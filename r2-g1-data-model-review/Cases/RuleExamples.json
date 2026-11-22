@@ -1,0 +1,2200 @@
+{
+  "scope": "Source-linked excerpts from G1 graphs and label votes",
+  "examples": [
+    {
+      "member": "F071",
+      "task": "F",
+      "state": "s:128",
+      "vote": {
+        "confidence": 0.96,
+        "evidence": [
+          {
+            "effect": "p:path_4cc2ca91ad6d2def8325:w1",
+            "kind": "observed_supply_and_holder_update",
+            "path": "p:path_4cc2ca91ad6d2def8325",
+            "peer": "p:path_4cc2ca91ad6d2def8325:w0"
+          },
+          {
+            "effect": "p:path_be95d2539256ee5694a8:w0",
+            "kind": "observed_supply_and_holder_update",
+            "path": "p:path_be95d2539256ee5694a8",
+            "peer": "p:path_be95d2539256ee5694a8:w1"
+          }
+        ],
+        "rule": "authored_aggregate_and_holder_update",
+        "sign": 1
+      },
+      "graph_id": "cdcf69663c89586ba87b6dab4949ad7b9a050f733f7f4087826ff8848895994e",
+      "source_path": "Cases/Sources/F071.sol",
+      "label_shard": "Data/WeakLabels/Labels-09.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 510,
+            "file": "unit.sol",
+            "length": 34,
+            "start": 3947
+          },
+          "effect_kind": "storage_write",
+          "holder": null,
+          "id": "p:path_4cc2ca91ad6d2def8325:w0",
+          "kind": "Operation",
+          "node_id": "p:path_4cc2ca91ad6d2def8325:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_4cc2ca91ad6d2def8325",
+          "phase": "runtime",
+          "quantity": {
+            "id": 496,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "+",
+          "source_anchor": {
+            "ast_id": 510,
+            "file": "unit.sol",
+            "length": 34,
+            "start": 3947
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              },
+              {
+                "id": 496,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "+"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 521,
+            "file": "unit.sol",
+            "length": 36,
+            "start": 3992
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "id": 494,
+            "kind": "parameter",
+            "type": "address"
+          },
+          "id": "p:path_4cc2ca91ad6d2def8325:w1",
+          "kind": "Operation",
+          "node_id": "p:path_4cc2ca91ad6d2def8325:w1",
+          "operator": "=",
+          "order": 1,
+          "path": "p:path_4cc2ca91ad6d2def8325",
+          "phase": "runtime",
+          "quantity": {
+            "id": 496,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "+",
+          "source_anchor": {
+            "ast_id": 521,
+            "file": "unit.sol",
+            "length": 36,
+            "start": 3992
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 128,
+                "segments": [
+                  {
+                    "key": {
+                      "id": 494,
+                      "kind": "parameter",
+                      "type": "address"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 496,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "+"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 601,
+            "file": "unit.sol",
+            "length": 47,
+            "start": 4548
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "kind": "actual_sender"
+          },
+          "id": "p:path_be95d2539256ee5694a8:w0",
+          "kind": "Operation",
+          "node_id": "p:path_be95d2539256ee5694a8:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_be95d2539256ee5694a8",
+          "phase": "runtime",
+          "quantity": {
+            "id": 567,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 601,
+            "file": "unit.sol",
+            "length": 47,
+            "start": 4548
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 128,
+                "segments": [
+                  {
+                    "key": {
+                      "kind": "actual_sender"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 567,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 614,
+            "file": "unit.sol",
+            "length": 37,
+            "start": 4647
+          },
+          "effect_kind": "storage_write",
+          "holder": null,
+          "id": "p:path_be95d2539256ee5694a8:w1",
+          "kind": "Operation",
+          "node_id": "p:path_be95d2539256ee5694a8:w1",
+          "operator": "=",
+          "order": 1,
+          "path": "p:path_be95d2539256ee5694a8",
+          "phase": "runtime",
+          "quantity": {
+            "id": 567,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 614,
+            "file": "unit.sol",
+            "length": 37,
+            "start": 4647
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              },
+              {
+                "id": 567,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 128,
+            "file": "unit.sol",
+            "length": 36,
+            "start": 1280
+          },
+          "fields": [],
+          "id": "s:128",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:128",
+          "persistent": true,
+          "root": 128,
+          "source_anchor": {
+            "ast_id": 128,
+            "file": "unit.sol",
+            "length": 36,
+            "start": 1280
+          },
+          "type": "mapping(address => uint256)"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_4cc2ca91ad6d2def8325": {
+          "entry": {
+            "anchor": {
+              "ast_id": 540,
+              "file": "unit.sol",
+              "length": 292,
+              "start": 3846
+            },
+            "id": "f:540",
+            "mutability": "nonpayable",
+            "signature": "mint(address,uint256)"
+          },
+          "flow": "returned",
+          "function": "f:540",
+          "id": "p:path_4cc2ca91ad6d2def8325",
+          "phase": "runtime"
+        },
+        "p:path_be95d2539256ee5694a8": {
+          "entry": {
+            "anchor": {
+              "ast_id": 622,
+              "file": "unit.sol",
+              "length": 365,
+              "start": 4364
+            },
+            "id": "f:622",
+            "mutability": "nonpayable",
+            "signature": "burn(uint256)"
+          },
+          "flow": "normal",
+          "function": "f:622",
+          "id": "p:path_be95d2539256ee5694a8",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": [
+        {
+          "end": "p:path_be95d2539256ee5694a8:w1",
+          "evidence": "consecutive_storage_writes",
+          "group": "sequence",
+          "path": "p:path_be95d2539256ee5694a8",
+          "phase": "runtime",
+          "rel": "next",
+          "start": "p:path_be95d2539256ee5694a8:w0"
+        },
+        {
+          "end": "p:path_4cc2ca91ad6d2def8325:w1",
+          "evidence": "consecutive_storage_writes",
+          "group": "sequence",
+          "path": "p:path_4cc2ca91ad6d2def8325",
+          "phase": "runtime",
+          "rel": "next",
+          "start": "p:path_4cc2ca91ad6d2def8325:w0"
+        }
+      ]
+    },
+    {
+      "member": "F121",
+      "task": "F",
+      "state": "s:74",
+      "vote": {
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "credit": "p:path_4d3012c53e2d835aa32d:w1",
+            "debit": "p:path_4d3012c53e2d835aa32d:w0",
+            "kind": "paired_holder_updates",
+            "ordinary": true,
+            "path": "p:path_4d3012c53e2d835aa32d"
+          },
+          {
+            "credit": "p:path_c17ec211bf3cf38279d8:w1",
+            "debit": "p:path_c17ec211bf3cf38279d8:w0",
+            "kind": "paired_holder_updates",
+            "ordinary": false,
+            "path": "p:path_c17ec211bf3cf38279d8"
+          }
+        ],
+        "rule": "authored_paired_ledger_and_observation",
+        "sign": 1
+      },
+      "graph_id": "4b2bd96a5706f97e62c0a667e1995105913a373f1d80b7368e4e7813c5930514",
+      "source_path": "Cases/Sources/F121.sol",
+      "label_shard": "Data/WeakLabels/Labels-16.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "kind": "actual_sender"
+          },
+          "id": "p:path_4d3012c53e2d835aa32d:w0",
+          "kind": "Operation",
+          "node_id": "p:path_4d3012c53e2d835aa32d:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_4d3012c53e2d835aa32d",
+          "phase": "runtime",
+          "quantity": {
+            "id": 202,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 74,
+                "segments": [
+                  {
+                    "key": {
+                      "kind": "actual_sender"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 202,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 355,
+            "file": "unit.sol",
+            "length": 30,
+            "start": 3669
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "id": 200,
+            "kind": "parameter",
+            "type": "address"
+          },
+          "id": "p:path_4d3012c53e2d835aa32d:w1",
+          "kind": "Operation",
+          "node_id": "p:path_4d3012c53e2d835aa32d:w1",
+          "operator": "+=",
+          "order": 1,
+          "path": "p:path_4d3012c53e2d835aa32d",
+          "phase": "runtime",
+          "quantity": {
+            "id": 202,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "+",
+          "source_anchor": {
+            "ast_id": 355,
+            "file": "unit.sol",
+            "length": 30,
+            "start": 3669
+          },
+          "value": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "id": 200,
+                        "kind": "parameter",
+                        "type": "address"
+                      },
+                      {
+                        "kind": "actual_sender"
+                      }
+                    ],
+                    "kind": "op",
+                    "op": "=="
+                  },
+                  {
+                    "args": [
+                      {
+                        "kind": "storage",
+                        "root": 74,
+                        "segments": [
+                          {
+                            "key": {
+                              "kind": "actual_sender"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": 202,
+                        "kind": "parameter",
+                        "type": "uint256"
+                      }
+                    ],
+                    "kind": "op",
+                    "op": "-"
+                  },
+                  {
+                    "kind": "storage",
+                    "root": 74,
+                    "segments": [
+                      {
+                        "key": {
+                          "id": 200,
+                          "kind": "parameter",
+                          "type": "address"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "ite"
+              },
+              {
+                "id": 202,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "+"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "id": 257,
+            "kind": "parameter",
+            "type": "address"
+          },
+          "id": "p:path_c17ec211bf3cf38279d8:w0",
+          "kind": "Operation",
+          "node_id": "p:path_c17ec211bf3cf38279d8:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime",
+          "quantity": {
+            "id": 261,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 74,
+                "segments": [
+                  {
+                    "key": {
+                      "id": 257,
+                      "kind": "parameter",
+                      "type": "address"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 261,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 355,
+            "file": "unit.sol",
+            "length": 30,
+            "start": 3669
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "id": 259,
+            "kind": "parameter",
+            "type": "address"
+          },
+          "id": "p:path_c17ec211bf3cf38279d8:w1",
+          "kind": "Operation",
+          "node_id": "p:path_c17ec211bf3cf38279d8:w1",
+          "operator": "+=",
+          "order": 1,
+          "path": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime",
+          "quantity": {
+            "id": 261,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "+",
+          "source_anchor": {
+            "ast_id": 355,
+            "file": "unit.sol",
+            "length": 30,
+            "start": 3669
+          },
+          "value": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "id": 257,
+                        "kind": "parameter",
+                        "type": "address"
+                      },
+                      {
+                        "id": 259,
+                        "kind": "parameter",
+                        "type": "address"
+                      }
+                    ],
+                    "kind": "op",
+                    "op": "=="
+                  },
+                  {
+                    "args": [
+                      {
+                        "kind": "storage",
+                        "root": 74,
+                        "segments": [
+                          {
+                            "key": {
+                              "id": 257,
+                              "kind": "parameter",
+                              "type": "address"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": 261,
+                        "kind": "parameter",
+                        "type": "uint256"
+                      }
+                    ],
+                    "kind": "op",
+                    "op": "-"
+                  },
+                  {
+                    "kind": "storage",
+                    "root": 74,
+                    "segments": [
+                      {
+                        "key": {
+                          "id": 259,
+                          "kind": "parameter",
+                          "type": "address"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "ite"
+              },
+              {
+                "id": 261,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "+"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 74,
+            "file": "unit.sol",
+            "length": 46,
+            "start": 785
+          },
+          "fields": [],
+          "id": "s:74",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:74",
+          "persistent": true,
+          "root": 74,
+          "source_anchor": {
+            "ast_id": 74,
+            "file": "unit.sol",
+            "length": 46,
+            "start": 785
+          },
+          "type": "mapping(address => uint256)"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_4d3012c53e2d835aa32d": {
+          "entry": {
+            "anchor": {
+              "ast_id": 218,
+              "file": "unit.sol",
+              "length": 175,
+              "start": 2269
+            },
+            "id": "f:218",
+            "mutability": "nonpayable",
+            "signature": "transfer(address,uint256)"
+          },
+          "flow": "returned",
+          "function": "f:218",
+          "id": "p:path_4d3012c53e2d835aa32d",
+          "phase": "runtime"
+        },
+        "p:path_c17ec211bf3cf38279d8": {
+          "entry": {
+            "anchor": {
+              "ast_id": 301,
+              "file": "unit.sol",
+              "length": 418,
+              "start": 2792
+            },
+            "id": "f:301",
+            "mutability": "nonpayable",
+            "signature": "transferFrom(address,address,uint256)"
+          },
+          "flow": "returned",
+          "function": "f:301",
+          "id": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": [
+        {
+          "end": "p:path_4d3012c53e2d835aa32d:w1",
+          "evidence": "consecutive_storage_writes",
+          "group": "sequence",
+          "path": "p:path_4d3012c53e2d835aa32d",
+          "phase": "runtime",
+          "rel": "next",
+          "start": "p:path_4d3012c53e2d835aa32d:w0"
+        },
+        {
+          "end": "p:path_c17ec211bf3cf38279d8:w1",
+          "evidence": "consecutive_storage_writes",
+          "group": "sequence",
+          "path": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime",
+          "rel": "next",
+          "start": "p:path_c17ec211bf3cf38279d8:w0"
+        }
+      ]
+    },
+    {
+      "member": "F143",
+      "task": "F",
+      "state": "s:3",
+      "vote": {
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "condition": "p:path_1eb2200777207804efb9:g0",
+            "kind": "caller_guard",
+            "path": "p:path_1eb2200777207804efb9"
+          },
+          {
+            "condition": "p:path_49675ed3748b541b116b:g0",
+            "kind": "caller_guard",
+            "path": "p:path_49675ed3748b541b116b"
+          },
+          {
+            "condition": "p:path_db11e192c5b4d1656533:g0",
+            "kind": "caller_guard",
+            "path": "p:path_db11e192c5b4d1656533"
+          }
+        ],
+        "rule": "authorization_or_control_non_quantity",
+        "sign": 0
+      },
+      "graph_id": "7898a593261b644f30223807e300ef1a239a80e876d240cff24f0c3669593798",
+      "source_path": "Cases/Sources/F143.sol",
+      "label_shard": "Data/WeakLabels/Labels-19.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 55,
+            "file": "unit.sol",
+            "length": 132,
+            "start": 499
+          },
+          "id": "p:path_1eb2200777207804efb9:g0",
+          "index": 0,
+          "kind": "Condition",
+          "node_id": "p:path_1eb2200777207804efb9:g0",
+          "path": "p:path_1eb2200777207804efb9",
+          "source_anchor": {
+            "ast_id": 55,
+            "file": "unit.sol",
+            "length": 132,
+            "start": 499
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "kind": "actual_sender"
+              },
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              }
+            ],
+            "kind": "op",
+            "op": "=="
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 332,
+            "file": "unit.sol",
+            "length": 228,
+            "start": 2936
+          },
+          "id": "p:path_49675ed3748b541b116b:g0",
+          "index": 0,
+          "kind": "Condition",
+          "node_id": "p:path_49675ed3748b541b116b:g0",
+          "path": "p:path_49675ed3748b541b116b",
+          "source_anchor": {
+            "ast_id": 332,
+            "file": "unit.sol",
+            "length": 228,
+            "start": 2936
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "kind": "actual_sender"
+              },
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              }
+            ],
+            "kind": "op",
+            "op": "=="
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 210,
+            "file": "unit.sol",
+            "length": 169,
+            "start": 2108
+          },
+          "id": "p:path_db11e192c5b4d1656533:g0",
+          "index": 0,
+          "kind": "Condition",
+          "node_id": "p:path_db11e192c5b4d1656533:g0",
+          "path": "p:path_db11e192c5b4d1656533",
+          "source_anchor": {
+            "ast_id": 210,
+            "file": "unit.sol",
+            "length": 169,
+            "start": 2108
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "kind": "actual_sender"
+              },
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              }
+            ],
+            "kind": "op",
+            "op": "=="
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 3,
+            "file": "unit.sol",
+            "length": 21,
+            "start": 90
+          },
+          "fields": [],
+          "id": "s:3",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:3",
+          "persistent": true,
+          "root": 3,
+          "source_anchor": {
+            "ast_id": 3,
+            "file": "unit.sol",
+            "length": 21,
+            "start": 90
+          },
+          "type": "address"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_1eb2200777207804efb9": {
+          "entry": {
+            "anchor": {
+              "ast_id": 55,
+              "file": "unit.sol",
+              "length": 132,
+              "start": 499
+            },
+            "id": "f:55",
+            "mutability": "nonpayable",
+            "signature": "changeOwner(address)"
+          },
+          "flow": "normal",
+          "function": "f:55",
+          "id": "p:path_1eb2200777207804efb9",
+          "phase": "runtime"
+        },
+        "p:path_49675ed3748b541b116b": {
+          "entry": {
+            "anchor": {
+              "ast_id": 332,
+              "file": "unit.sol",
+              "length": 228,
+              "start": 2936
+            },
+            "id": "f:332",
+            "mutability": "nonpayable",
+            "signature": "burnUnsold()"
+          },
+          "flow": "normal",
+          "function": "f:332",
+          "id": "p:path_49675ed3748b541b116b",
+          "phase": "runtime"
+        },
+        "p:path_db11e192c5b4d1656533": {
+          "entry": {
+            "anchor": {
+              "ast_id": 210,
+              "file": "unit.sol",
+              "length": 169,
+              "start": 2108
+            },
+            "id": "f:210",
+            "mutability": "nonpayable",
+            "signature": "setToken(address)"
+          },
+          "flow": "normal",
+          "function": "f:210",
+          "id": "p:path_db11e192c5b4d1656533",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": []
+    },
+    {
+      "member": "F121",
+      "task": "F",
+      "state": "s:80",
+      "vote": {
+        "confidence": 0.89,
+        "evidence": [
+          {
+            "effect": "p:path_c17ec211bf3cf38279d8:w0",
+            "kind": "same_ordered_keys_consumed",
+            "path": "p:path_c17ec211bf3cf38279d8"
+          }
+        ],
+        "rule": "consumable_delegation_without_value_effect",
+        "sign": 0
+      },
+      "graph_id": "4b2bd96a5706f97e62c0a667e1995105913a373f1d80b7368e4e7813c5930514",
+      "source_path": "Cases/Sources/F121.sol",
+      "label_shard": "Data/WeakLabels/Labels-16.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "id": 257,
+            "kind": "parameter",
+            "type": "address"
+          },
+          "id": "p:path_c17ec211bf3cf38279d8:w0",
+          "kind": "Operation",
+          "node_id": "p:path_c17ec211bf3cf38279d8:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime",
+          "quantity": {
+            "id": 261,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 74,
+                "segments": [
+                  {
+                    "key": {
+                      "id": 257,
+                      "kind": "parameter",
+                      "type": "address"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 261,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 80,
+            "file": "unit.sol",
+            "length": 69,
+            "start": 838
+          },
+          "fields": [],
+          "id": "s:80",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:80",
+          "persistent": true,
+          "root": 80,
+          "source_anchor": {
+            "ast_id": 80,
+            "file": "unit.sol",
+            "length": 69,
+            "start": 838
+          },
+          "type": "mapping(address => mapping(address => uint256))"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_c17ec211bf3cf38279d8": {
+          "entry": {
+            "anchor": {
+              "ast_id": 301,
+              "file": "unit.sol",
+              "length": 418,
+              "start": 2792
+            },
+            "id": "f:301",
+            "mutability": "nonpayable",
+            "signature": "transferFrom(address,address,uint256)"
+          },
+          "flow": "returned",
+          "function": "f:301",
+          "id": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": []
+    },
+    {
+      "member": "F108",
+      "task": "F",
+      "state": "s:337",
+      "vote": {
+        "confidence": 0.76,
+        "evidence": [
+          {
+            "access": "p:path_4b1571addaca8a25d981:w0:write:0",
+            "effect": "p:path_4b1571addaca8a25d981:w0",
+            "kind": "write_type"
+          }
+        ],
+        "rule": "non_quantity_metadata_storage",
+        "sign": 0
+      },
+      "graph_id": "621a5c88b8c88ba5d38003da38a4789ef1ecbeb49ab460fd71e0e4c0890f955b",
+      "source_path": "Cases/Sources/F108.sol",
+      "label_shard": "Data/WeakLabels/Labels-15.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 500,
+            "file": "unit.sol",
+            "length": 13,
+            "start": 4965
+          },
+          "effect_kind": "storage_write",
+          "holder": null,
+          "id": "p:path_4b1571addaca8a25d981:w0",
+          "kind": "Operation",
+          "node_id": "p:path_4b1571addaca8a25d981:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_4b1571addaca8a25d981",
+          "phase": "runtime",
+          "quantity": null,
+          "sign": null,
+          "source_anchor": {
+            "ast_id": 500,
+            "file": "unit.sol",
+            "length": 13,
+            "start": 4965
+          },
+          "value": {
+            "id": 485,
+            "kind": "parameter",
+            "type": "string"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 500,
+            "file": "unit.sol",
+            "length": 13,
+            "start": 4965
+          },
+          "frame": "p:path_4b1571addaca8a25d981",
+          "id": "p:path_4b1571addaca8a25d981:w0:write:0",
+          "instance": null,
+          "keys": [],
+          "kind": "Access",
+          "mode": "write",
+          "node_id": "p:path_4b1571addaca8a25d981:w0:write:0",
+          "source_anchor": {
+            "ast_id": 500,
+            "file": "unit.sol",
+            "length": 13,
+            "start": 4965
+          },
+          "state": "s:337",
+          "term": {
+            "kind": "storage",
+            "root": 337,
+            "segments": []
+          },
+          "type": "string"
+        },
+        {
+          "anchor": {
+            "ast_id": 337,
+            "file": "unit.sol",
+            "length": 20,
+            "start": 3366
+          },
+          "fields": [],
+          "id": "s:337",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:337",
+          "persistent": true,
+          "root": 337,
+          "source_anchor": {
+            "ast_id": 337,
+            "file": "unit.sol",
+            "length": 20,
+            "start": 3366
+          },
+          "type": "string"
+        }
+      ],
+      "selected_graph_paths": {},
+      "edges_between_selected_nodes": [
+        {
+          "end": "p:path_4b1571addaca8a25d981:w0:write:0",
+          "evidence": "lowered_access",
+          "group": "write",
+          "rel": "writes",
+          "start": "p:path_4b1571addaca8a25d981:w0"
+        },
+        {
+          "end": "s:337",
+          "evidence": "declaration_and_field",
+          "group": "storage",
+          "rel": "access_of",
+          "start": "p:path_4b1571addaca8a25d981:w0:write:0"
+        }
+      ]
+    },
+    {
+      "member": "F143",
+      "task": "P",
+      "state": "s:3",
+      "vote": {
+        "confidence": 0.98,
+        "evidence": [
+          {
+            "condition": "p:path_1eb2200777207804efb9:g0",
+            "kind": "caller_guard",
+            "path": "p:path_1eb2200777207804efb9"
+          },
+          {
+            "condition": "p:path_49675ed3748b541b116b:g0",
+            "kind": "caller_guard",
+            "path": "p:path_49675ed3748b541b116b"
+          },
+          {
+            "condition": "p:path_db11e192c5b4d1656533:g0",
+            "kind": "caller_guard",
+            "path": "p:path_db11e192c5b4d1656533"
+          }
+        ],
+        "rule": "caller_bound_predicate",
+        "sign": 1
+      },
+      "graph_id": "7898a593261b644f30223807e300ef1a239a80e876d240cff24f0c3669593798",
+      "source_path": "Cases/Sources/F143.sol",
+      "label_shard": "Data/WeakLabels/Labels-19.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 55,
+            "file": "unit.sol",
+            "length": 132,
+            "start": 499
+          },
+          "id": "p:path_1eb2200777207804efb9:g0",
+          "index": 0,
+          "kind": "Condition",
+          "node_id": "p:path_1eb2200777207804efb9:g0",
+          "path": "p:path_1eb2200777207804efb9",
+          "source_anchor": {
+            "ast_id": 55,
+            "file": "unit.sol",
+            "length": 132,
+            "start": 499
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "kind": "actual_sender"
+              },
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              }
+            ],
+            "kind": "op",
+            "op": "=="
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 332,
+            "file": "unit.sol",
+            "length": 228,
+            "start": 2936
+          },
+          "id": "p:path_49675ed3748b541b116b:g0",
+          "index": 0,
+          "kind": "Condition",
+          "node_id": "p:path_49675ed3748b541b116b:g0",
+          "path": "p:path_49675ed3748b541b116b",
+          "source_anchor": {
+            "ast_id": 332,
+            "file": "unit.sol",
+            "length": 228,
+            "start": 2936
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "kind": "actual_sender"
+              },
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              }
+            ],
+            "kind": "op",
+            "op": "=="
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 210,
+            "file": "unit.sol",
+            "length": 169,
+            "start": 2108
+          },
+          "id": "p:path_db11e192c5b4d1656533:g0",
+          "index": 0,
+          "kind": "Condition",
+          "node_id": "p:path_db11e192c5b4d1656533:g0",
+          "path": "p:path_db11e192c5b4d1656533",
+          "source_anchor": {
+            "ast_id": 210,
+            "file": "unit.sol",
+            "length": 169,
+            "start": 2108
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "kind": "actual_sender"
+              },
+              {
+                "kind": "storage",
+                "root": 3,
+                "segments": []
+              }
+            ],
+            "kind": "op",
+            "op": "=="
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 3,
+            "file": "unit.sol",
+            "length": 21,
+            "start": 90
+          },
+          "fields": [],
+          "id": "s:3",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:3",
+          "persistent": true,
+          "root": 3,
+          "source_anchor": {
+            "ast_id": 3,
+            "file": "unit.sol",
+            "length": 21,
+            "start": 90
+          },
+          "type": "address"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_1eb2200777207804efb9": {
+          "entry": {
+            "anchor": {
+              "ast_id": 55,
+              "file": "unit.sol",
+              "length": 132,
+              "start": 499
+            },
+            "id": "f:55",
+            "mutability": "nonpayable",
+            "signature": "changeOwner(address)"
+          },
+          "flow": "normal",
+          "function": "f:55",
+          "id": "p:path_1eb2200777207804efb9",
+          "phase": "runtime"
+        },
+        "p:path_49675ed3748b541b116b": {
+          "entry": {
+            "anchor": {
+              "ast_id": 332,
+              "file": "unit.sol",
+              "length": 228,
+              "start": 2936
+            },
+            "id": "f:332",
+            "mutability": "nonpayable",
+            "signature": "burnUnsold()"
+          },
+          "flow": "normal",
+          "function": "f:332",
+          "id": "p:path_49675ed3748b541b116b",
+          "phase": "runtime"
+        },
+        "p:path_db11e192c5b4d1656533": {
+          "entry": {
+            "anchor": {
+              "ast_id": 210,
+              "file": "unit.sol",
+              "length": 169,
+              "start": 2108
+            },
+            "id": "f:210",
+            "mutability": "nonpayable",
+            "signature": "setToken(address)"
+          },
+          "flow": "normal",
+          "function": "f:210",
+          "id": "p:path_db11e192c5b4d1656533",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": []
+    },
+    {
+      "member": "F126",
+      "task": "P",
+      "state": "s:209",
+      "vote": {
+        "confidence": 0.91,
+        "evidence": [
+          {
+            "condition": "p:path_01a644826028f1d0ee76:g3",
+            "effect": "p:path_01a644826028f1d0ee76:w0",
+            "kind": "qualified_control_of_authored_effect",
+            "path": "p:path_01a644826028f1d0ee76"
+          },
+          {
+            "condition": "p:path_01a644826028f1d0ee76:g3",
+            "effect": "p:path_01a644826028f1d0ee76:w0",
+            "kind": "qualified_control_of_authored_effect",
+            "path": "p:path_01a644826028f1d0ee76"
+          },
+          {
+            "condition": "p:path_317ab5ac54a29b786409:g3",
+            "effect": "p:path_317ab5ac54a29b786409:w0",
+            "kind": "qualified_control_of_authored_effect",
+            "path": "p:path_317ab5ac54a29b786409"
+          },
+          {
+            "condition": "p:path_317ab5ac54a29b786409:g3",
+            "effect": "p:path_317ab5ac54a29b786409:w0",
+            "kind": "qualified_control_of_authored_effect",
+            "path": "p:path_317ab5ac54a29b786409"
+          },
+          {
+            "condition": "p:path_317ab5ac54a29b786409:g9",
+            "effect": "p:path_317ab5ac54a29b786409:w0",
+            "kind": "qualified_control_of_authored_effect",
+            "path": "p:path_317ab5ac54a29b786409"
+          },
+          {
+            "condition": "p:path_317ab5ac54a29b786409:g9",
+            "effect": "p:path_317ab5ac54a29b786409:w0",
+            "kind": "qualified_control_of_authored_effect",
+            "path": "p:path_317ab5ac54a29b786409"
+          }
+        ],
+        "rule": "eligibility_control_of_observed_asset_action",
+        "sign": 1
+      },
+      "graph_id": "f0eb76dcf2706aed6eea9a9757f7029d2e102447eb94f8a73ab6ea7ea38e2b6b",
+      "source_path": "Cases/Sources/F126.sol",
+      "label_shard": "Data/WeakLabels/Labels-17.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 381,
+            "file": "unit.sol",
+            "length": 275,
+            "start": 4431
+          },
+          "id": "p:path_01a644826028f1d0ee76:g3",
+          "index": 3,
+          "kind": "Condition",
+          "node_id": "p:path_01a644826028f1d0ee76:g3",
+          "path": "p:path_01a644826028f1d0ee76",
+          "source_anchor": {
+            "ast_id": 381,
+            "file": "unit.sol",
+            "length": 275,
+            "start": 4431
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "kind": "storage",
+                    "root": 209,
+                    "segments": [
+                      {
+                        "key": {
+                          "kind": "actual_sender"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "!"
+              },
+              {
+                "args": [
+                  {
+                    "kind": "storage",
+                    "root": 209,
+                    "segments": [
+                      {
+                        "key": {
+                          "base": {
+                            "id": 346,
+                            "kind": "parameter",
+                            "type": "address[]"
+                          },
+                          "key": {
+                            "kind": "literal",
+                            "value": 0
+                          },
+                          "kind": "index"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "!"
+              }
+            ],
+            "kind": "op",
+            "op": "and"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 631,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 7395
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "kind": "actual_sender"
+          },
+          "id": "p:path_01a644826028f1d0ee76:w0",
+          "kind": "Operation",
+          "node_id": "p:path_01a644826028f1d0ee76:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_01a644826028f1d0ee76",
+          "phase": "runtime",
+          "quantity": {
+            "base": {
+              "id": 349,
+              "kind": "parameter",
+              "type": "uint256[]"
+            },
+            "key": {
+              "kind": "literal",
+              "value": 0
+            },
+            "kind": "index"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 631,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 7395
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 199,
+                "segments": [
+                  {
+                    "key": {
+                      "kind": "actual_sender"
+                    }
+                  }
+                ]
+              },
+              {
+                "base": {
+                  "id": 349,
+                  "kind": "parameter",
+                  "type": "uint256[]"
+                },
+                "key": {
+                  "kind": "literal",
+                  "value": 0
+                },
+                "kind": "index"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 381,
+            "file": "unit.sol",
+            "length": 275,
+            "start": 4431
+          },
+          "id": "p:path_317ab5ac54a29b786409:g3",
+          "index": 3,
+          "kind": "Condition",
+          "node_id": "p:path_317ab5ac54a29b786409:g3",
+          "path": "p:path_317ab5ac54a29b786409",
+          "source_anchor": {
+            "ast_id": 381,
+            "file": "unit.sol",
+            "length": 275,
+            "start": 4431
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "kind": "storage",
+                    "root": 209,
+                    "segments": [
+                      {
+                        "key": {
+                          "kind": "actual_sender"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "!"
+              },
+              {
+                "args": [
+                  {
+                    "kind": "storage",
+                    "root": 209,
+                    "segments": [
+                      {
+                        "key": {
+                          "base": {
+                            "id": 346,
+                            "kind": "parameter",
+                            "type": "address[]"
+                          },
+                          "key": {
+                            "kind": "literal",
+                            "value": 0
+                          },
+                          "kind": "index"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "!"
+              }
+            ],
+            "kind": "op",
+            "op": "and"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 381,
+            "file": "unit.sol",
+            "length": 275,
+            "start": 4431
+          },
+          "id": "p:path_317ab5ac54a29b786409:g9",
+          "index": 9,
+          "kind": "Condition",
+          "node_id": "p:path_317ab5ac54a29b786409:g9",
+          "path": "p:path_317ab5ac54a29b786409",
+          "source_anchor": {
+            "ast_id": 381,
+            "file": "unit.sol",
+            "length": 275,
+            "start": 4431
+          },
+          "source_binding": "lowered_path_entry_span",
+          "term": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "kind": "storage",
+                    "root": 209,
+                    "segments": [
+                      {
+                        "key": {
+                          "kind": "actual_sender"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "!"
+              },
+              {
+                "args": [
+                  {
+                    "kind": "storage",
+                    "root": 209,
+                    "segments": [
+                      {
+                        "key": {
+                          "base": {
+                            "id": 346,
+                            "kind": "parameter",
+                            "type": "address[]"
+                          },
+                          "key": {
+                            "args": [
+                              {
+                                "kind": "literal",
+                                "value": 0
+                              },
+                              {
+                                "kind": "literal",
+                                "value": 1
+                              }
+                            ],
+                            "checked": true,
+                            "kind": "typed_integer_arithmetic",
+                            "operator": "+",
+                            "type": "uint8"
+                          },
+                          "kind": "index"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "kind": "op",
+                "op": "!"
+              }
+            ],
+            "kind": "op",
+            "op": "and"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 631,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 7395
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "kind": "actual_sender"
+          },
+          "id": "p:path_317ab5ac54a29b786409:w0",
+          "kind": "Operation",
+          "node_id": "p:path_317ab5ac54a29b786409:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_317ab5ac54a29b786409",
+          "phase": "runtime",
+          "quantity": {
+            "base": {
+              "id": 349,
+              "kind": "parameter",
+              "type": "uint256[]"
+            },
+            "key": {
+              "kind": "literal",
+              "value": 0
+            },
+            "kind": "index"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 631,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 7395
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 199,
+                "segments": [
+                  {
+                    "key": {
+                      "kind": "actual_sender"
+                    }
+                  }
+                ]
+              },
+              {
+                "base": {
+                  "id": 349,
+                  "kind": "parameter",
+                  "type": "uint256[]"
+                },
+                "key": {
+                  "kind": "literal",
+                  "value": 0
+                },
+                "kind": "index"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 209,
+            "file": "unit.sol",
+            "length": 44,
+            "start": 2332
+          },
+          "fields": [],
+          "id": "s:209",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:209",
+          "persistent": true,
+          "root": 209,
+          "source_anchor": {
+            "ast_id": 209,
+            "file": "unit.sol",
+            "length": 44,
+            "start": 2332
+          },
+          "type": "mapping(address => bool)"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_01a644826028f1d0ee76": {
+          "entry": {
+            "anchor": {
+              "ast_id": 381,
+              "file": "unit.sol",
+              "length": 275,
+              "start": 4431
+            },
+            "id": "f:381",
+            "mutability": "nonpayable",
+            "signature": "transferArray(address[],uint256[])"
+          },
+          "flow": "returned",
+          "function": "f:381",
+          "id": "p:path_01a644826028f1d0ee76",
+          "phase": "runtime"
+        },
+        "p:path_317ab5ac54a29b786409": {
+          "entry": {
+            "anchor": {
+              "ast_id": 381,
+              "file": "unit.sol",
+              "length": 275,
+              "start": 4431
+            },
+            "id": "f:381",
+            "mutability": "nonpayable",
+            "signature": "transferArray(address[],uint256[])"
+          },
+          "flow": "returned",
+          "function": "f:381",
+          "id": "p:path_317ab5ac54a29b786409",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": [
+        {
+          "end": "p:path_01a644826028f1d0ee76:w0",
+          "evidence": "evaluated_guard",
+          "group": "control",
+          "path": "p:path_01a644826028f1d0ee76",
+          "rel": "path_requires",
+          "start": "p:path_01a644826028f1d0ee76:g3"
+        },
+        {
+          "end": "p:path_317ab5ac54a29b786409:w0",
+          "evidence": "evaluated_guard",
+          "group": "control",
+          "path": "p:path_317ab5ac54a29b786409",
+          "rel": "path_requires",
+          "start": "p:path_317ab5ac54a29b786409:g3"
+        },
+        {
+          "end": "p:path_317ab5ac54a29b786409:w0",
+          "evidence": "evaluated_guard",
+          "group": "control",
+          "path": "p:path_317ab5ac54a29b786409",
+          "rel": "path_requires",
+          "start": "p:path_317ab5ac54a29b786409:g9"
+        }
+      ]
+    },
+    {
+      "member": "F121",
+      "task": "P",
+      "state": "s:74",
+      "vote": {
+        "confidence": 0.91,
+        "evidence": [
+          {
+            "effect": "p:path_4d3012c53e2d835aa32d:w0",
+            "kind": "amount_availability",
+            "path": "p:path_4d3012c53e2d835aa32d"
+          },
+          {
+            "effect": "p:path_c17ec211bf3cf38279d8:w0",
+            "kind": "amount_availability",
+            "path": "p:path_c17ec211bf3cf38279d8"
+          }
+        ],
+        "rule": "only_amount_capacity_guard_in_authored_ledger",
+        "sign": 0
+      },
+      "graph_id": "4b2bd96a5706f97e62c0a667e1995105913a373f1d80b7368e4e7813c5930514",
+      "source_path": "Cases/Sources/F121.sol",
+      "label_shard": "Data/WeakLabels/Labels-16.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "kind": "actual_sender"
+          },
+          "id": "p:path_4d3012c53e2d835aa32d:w0",
+          "kind": "Operation",
+          "node_id": "p:path_4d3012c53e2d835aa32d:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_4d3012c53e2d835aa32d",
+          "phase": "runtime",
+          "quantity": {
+            "id": 202,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 74,
+                "segments": [
+                  {
+                    "key": {
+                      "kind": "actual_sender"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 202,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "id": 257,
+            "kind": "parameter",
+            "type": "address"
+          },
+          "id": "p:path_c17ec211bf3cf38279d8:w0",
+          "kind": "Operation",
+          "node_id": "p:path_c17ec211bf3cf38279d8:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime",
+          "quantity": {
+            "id": 261,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 74,
+                "segments": [
+                  {
+                    "key": {
+                      "id": 257,
+                      "kind": "parameter",
+                      "type": "address"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 261,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 74,
+            "file": "unit.sol",
+            "length": 46,
+            "start": 785
+          },
+          "fields": [],
+          "id": "s:74",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:74",
+          "persistent": true,
+          "root": 74,
+          "source_anchor": {
+            "ast_id": 74,
+            "file": "unit.sol",
+            "length": 46,
+            "start": 785
+          },
+          "type": "mapping(address => uint256)"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_4d3012c53e2d835aa32d": {
+          "entry": {
+            "anchor": {
+              "ast_id": 218,
+              "file": "unit.sol",
+              "length": 175,
+              "start": 2269
+            },
+            "id": "f:218",
+            "mutability": "nonpayable",
+            "signature": "transfer(address,uint256)"
+          },
+          "flow": "returned",
+          "function": "f:218",
+          "id": "p:path_4d3012c53e2d835aa32d",
+          "phase": "runtime"
+        },
+        "p:path_c17ec211bf3cf38279d8": {
+          "entry": {
+            "anchor": {
+              "ast_id": 301,
+              "file": "unit.sol",
+              "length": 418,
+              "start": 2792
+            },
+            "id": "f:301",
+            "mutability": "nonpayable",
+            "signature": "transferFrom(address,address,uint256)"
+          },
+          "flow": "returned",
+          "function": "f:301",
+          "id": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": []
+    },
+    {
+      "member": "F121",
+      "task": "P",
+      "state": "s:80",
+      "vote": {
+        "confidence": 0.94,
+        "evidence": [
+          {
+            "effect": "p:path_c17ec211bf3cf38279d8:w0",
+            "kind": "same_ordered_keys_consumed",
+            "path": "p:path_c17ec211bf3cf38279d8"
+          }
+        ],
+        "rule": "structural_delegation_consumption",
+        "sign": 1
+      },
+      "graph_id": "4b2bd96a5706f97e62c0a667e1995105913a373f1d80b7368e4e7813c5930514",
+      "source_path": "Cases/Sources/F121.sol",
+      "label_shard": "Data/WeakLabels/Labels-16.json",
+      "selected_graph_nodes": [
+        {
+          "anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "effect_kind": "storage_write",
+          "holder": {
+            "id": 257,
+            "kind": "parameter",
+            "type": "address"
+          },
+          "id": "p:path_c17ec211bf3cf38279d8:w0",
+          "kind": "Operation",
+          "node_id": "p:path_c17ec211bf3cf38279d8:w0",
+          "operator": "=",
+          "order": 0,
+          "path": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime",
+          "quantity": {
+            "id": 261,
+            "kind": "parameter",
+            "type": "uint256"
+          },
+          "sign": "-",
+          "source_anchor": {
+            "ast_id": 349,
+            "file": "unit.sol",
+            "length": 42,
+            "start": 3616
+          },
+          "value": {
+            "args": [
+              {
+                "kind": "storage",
+                "root": 74,
+                "segments": [
+                  {
+                    "key": {
+                      "id": 257,
+                      "kind": "parameter",
+                      "type": "address"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 261,
+                "kind": "parameter",
+                "type": "uint256"
+              }
+            ],
+            "kind": "op",
+            "op": "-"
+          }
+        },
+        {
+          "anchor": {
+            "ast_id": 80,
+            "file": "unit.sol",
+            "length": 69,
+            "start": 838
+          },
+          "fields": [],
+          "id": "s:80",
+          "kind": "State",
+          "label": "state_declaration",
+          "node_id": "s:80",
+          "persistent": true,
+          "root": 80,
+          "source_anchor": {
+            "ast_id": 80,
+            "file": "unit.sol",
+            "length": 69,
+            "start": 838
+          },
+          "type": "mapping(address => mapping(address => uint256))"
+        }
+      ],
+      "selected_graph_paths": {
+        "p:path_c17ec211bf3cf38279d8": {
+          "entry": {
+            "anchor": {
+              "ast_id": 301,
+              "file": "unit.sol",
+              "length": 418,
+              "start": 2792
+            },
+            "id": "f:301",
+            "mutability": "nonpayable",
+            "signature": "transferFrom(address,address,uint256)"
+          },
+          "flow": "returned",
+          "function": "f:301",
+          "id": "p:path_c17ec211bf3cf38279d8",
+          "phase": "runtime"
+        }
+      },
+      "edges_between_selected_nodes": []
+    }
+  ]
+}

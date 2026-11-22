@@ -1,0 +1,27 @@
+{
+  "scope": "Source-holdout commitment. Indexed families remain private until review permits opening them.",
+  "status": "reserved_source_only",
+  "reserve_id": "c474b42bf9a01d969b68a607f23195044f962fcba63b17d1d1d9feda9d88b855",
+  "local_frozen_manifest_sha256": "d72ca9d47a324503149c8ba612124814292f326a434da8fb1e2e02f8db970d09",
+  "corpus_commit": "2d5770aab6b92920e21ff0ea6c870160243a7c25",
+  "count": 48,
+  "excluded_g1_intake_all_statuses": 144,
+  "excluded_r1_engineering_sources": 15,
+  "exclusions_checked": [
+    "intake grouping",
+    "known source SHA",
+    "normalized target",
+    "AST shape",
+    "known deployment",
+    "7-gram containment>=0.84"
+  ],
+  "rejection_count_by_reason": {
+    "near_clone_held_or_reserved": 8
+  },
+  "used_for_training": 0,
+  "compiled_for_evaluation": 0,
+  "weak_labels": 0,
+  "inference_calls": 0,
+  "risk_labels": 0,
+  "available_evidence": "Aggregate or local replay receipt. Full membership is needed to reproduce exclusion."
+}

@@ -1,0 +1,27 @@
+{
+  "work_round": "20261124_r1",
+  "status": "OPEN",
+  "gates": {
+    "G1": {
+      "evidence": "completed",
+      "independent_review": "awaiting_decision_chat",
+      "current_weights": "frozen_development_candidate",
+      "training": "completed_cpu",
+      "provenance_check": "original graph inputs 121/121 yield original labels, controlled seed reconstruction 121/121",
+      "remaining_limit": "F030 graph extraction can reach the 150000 normalization budget with a different Python hash seed; use separate diagnostic receipts and do not upgrade weak labels into risk evidence"
+    },
+    "G2": {
+      "status": "awaiting_g1_review",
+      "prior_local_wiring_diagnostics": 4
+    },
+    "G3": {
+      "status": "awaiting_g1_and_g2_review",
+      "formal_risk_evaluation": false
+    }
+  },
+  "policies": {
+    "refit": false,
+    "all_144_excluded_from_independent_detection_panel": true,
+    "reserve_source_only": 48
+  }
+}

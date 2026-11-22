@@ -1,0 +1,322 @@
+{
+ "gate": "G1",
+ "identity_status": "completed",
+ "training_status": "completed_cpu_frozen",
+ "intended_role": "development_candidate_weights",
+ "waiting_for_independent_review": true,
+ "model": {
+  "schema": "PFGraphCheckpointV2",
+  "feature_version": "be7458e6c88073e0d3ba335ab56a560d88c7d3fac31b44f5e5dce1f37571e938",
+  "policy": "pf_weak_supervision_v2.1",
+  "tasks": [
+   "P",
+   "F"
+  ],
+  "config": {
+   "seed": 314159,
+   "architecture": "2xRGCN+1xRelationAttention",
+   "hidden": 128,
+   "bases": 6,
+   "heads": 4,
+   "dropout": 0.15,
+   "epochs": 16,
+   "early_stop": 5,
+   "learning_rate": 0.002,
+   "batch_graphs": 12,
+   "confidence_floor": 0.1,
+   "graph_family_limit": 144,
+   "split_salt": "r2-independent-disl-20261124-v1"
+  },
+  "epochs_run": 13,
+  "selected_epoch": 8,
+  "weights_sha256": "e37db560ed77c6bde7bf67a0238f64706e9412b98e89d19a4e63368732d7d194",
+  "fit_identity": "9d935d65eb79715e62cb50ceef6833187009d5a824ebc14ccf95e3dae95d2410",
+  "torch": "2.7.1+cpu",
+  "device": "cpu",
+  "thresholds": {
+   "p": 0.55,
+   "f": 0.55
+  },
+  "model_id": "d42662ad78ce057e3f0c7c99221e5f482666b04f74f357a891e369ecf291b835"
+ },
+ "fit_labeled_roles": {
+  "compiled_no_observed_label": 14,
+  "excluded_from_learning": 23,
+  "weak_label_test": 17,
+  "optimizer": 76,
+  "validation_selection": 14
+ },
+ "fold_members": {
+  "train": {
+   "scheduled": 107,
+   "clone_groups": 97,
+   "accepted_graphs": 88,
+   "built_clone_groups": 78,
+   "unique_compiled_contract_targets": 88,
+   "states": 1476,
+   "actual_use": 76,
+   "actual_groups": 66,
+   "actual_use_kind": "optimizer",
+   "build_status": {
+    "completed": 88,
+    "technical_failure": 16,
+    "budget_skipped": 3
+   },
+   "weak_counts": {
+    "P": {
+     "positive": 126,
+     "negative": 22,
+     "unknown": 1328,
+     "conflict": 0
+    },
+    "F": {
+     "positive": 48,
+     "negative": 140,
+     "unknown": 1288,
+     "conflict": 0
+    }
+   }
+  },
+  "validation": {
+   "scheduled": 16,
+   "clone_groups": 15,
+   "accepted_graphs": 14,
+   "built_clone_groups": 13,
+   "unique_compiled_contract_targets": 14,
+   "states": 230,
+   "actual_use": 14,
+   "actual_groups": 13,
+   "actual_use_kind": "validation_selection",
+   "build_status": {
+    "completed": 14,
+    "technical_failure": 2
+   },
+   "weak_counts": {
+    "P": {
+     "positive": 28,
+     "negative": 6,
+     "unknown": 196,
+     "conflict": 0
+    },
+    "F": {
+     "positive": 12,
+     "negative": 31,
+     "unknown": 187,
+     "conflict": 0
+    }
+   }
+  },
+  "test": {
+   "scheduled": 21,
+   "clone_groups": 19,
+   "accepted_graphs": 19,
+   "built_clone_groups": 17,
+   "unique_compiled_contract_targets": 19,
+   "states": 270,
+   "actual_use": 17,
+   "actual_groups": 15,
+   "actual_use_kind": "weak_label_test",
+   "build_status": {
+    "completed": 19,
+    "budget_skipped": 1,
+    "technical_failure": 1
+   },
+   "weak_counts": {
+    "P": {
+     "positive": 26,
+     "negative": 5,
+     "unknown": 239,
+     "conflict": 0
+    },
+    "F": {
+     "positive": 14,
+     "negative": 29,
+     "unknown": 227,
+     "conflict": 0
+    }
+   }
+  }
+ },
+ "totals": {
+  "candidates": 144,
+  "scheduled_clone_groups": 131,
+  "graph_accepted": 121,
+  "actual_failed_or_limited": 23,
+  "unique_successful_clones": 108,
+  "unique_successful_source_contracts": 121,
+  "state_nodes": 1976,
+  "weak_counts": {
+   "P": {
+    "positive": 180,
+    "negative": 33,
+    "unknown": 1763,
+    "conflict": 0
+   },
+   "F": {
+    "positive": 74,
+    "negative": 200,
+    "unknown": 1702,
+    "conflict": 0
+   }
+  }
+ },
+ "rule_hits": {
+  "F:authored_aggregate_and_holder_update": {
+   "1": 39
+  },
+  "F:authored_paired_ledger_and_observation": {
+   "1": 49
+  },
+  "F:authorization_or_control_non_quantity": {
+   "0": 141
+  },
+  "F:consumable_delegation_without_value_effect": {
+   "0": 32
+  },
+  "F:non_quantity_metadata_storage": {
+   "0": 27
+  },
+  "P:caller_bound_predicate": {
+   "1": 128
+  },
+  "P:eligibility_control_of_observed_asset_action": {
+   "1": 20
+  },
+  "P:only_amount_capacity_guard_in_authored_ledger": {
+   "0": 33
+  },
+  "P:structural_delegation_consumption": {
+   "1": 32
+  }
+ },
+ "joint_state_counts": {
+  "P=?|F=?": 1695,
+  "P=0|F=1": 33,
+  "P=1|F=0": 173,
+  "P=?|F=1": 41,
+  "P=?|F=0": 27,
+  "P=1|F=?": 7
+ },
+ "already_used_r2_engineering_cases": [
+  {
+   "id": "N02",
+   "source": "c1c9c0042b9c41989e69888b1ca16ecbfc70ad897c9baf2216289e07704465e9",
+   "upstream_family": "e449d1fbee48bea37fcaff8c",
+   "purpose": "component wiring of unchanged R1 regression panel; no risk evaluation"
+  },
+  {
+   "id": "P03",
+   "source": "8eeef7b0398d018283e83e275399eabee6a58cc3728a5685c52ade219f05a37c",
+   "upstream_family": "056f85062a4468c506b0ef6e",
+   "purpose": "component wiring of unchanged R1 regression panel; no risk evaluation"
+  },
+  {
+   "id": "P05",
+   "source": "88de502dc01a9409dd7a46e2f3785a1d7b158726b207c9db47311dab5fa7a48c",
+   "upstream_family": "703ca8370dfff65dd8a48b18",
+   "purpose": "component wiring of unchanged R1 regression panel; no risk evaluation"
+  },
+  {
+   "id": "P14",
+   "source": "6c91fcaf8439a95f8b039f80bfb0c7bb5c1152067f8ca8bb0f0bf5b7ccf4664e",
+   "upstream_family": "6667b3081fdfffd21b2945aa",
+   "purpose": "component wiring of unchanged R1 regression panel; no risk evaluation"
+  }
+ ],
+ "planned_old_engineering_panel": [
+  {
+   "id": "P02",
+   "source": "8a839abf456a5bed8d5f8da7e009494830dd11da2854ec34202fe6c21036e6fd",
+   "upstream_family": "358919eb358548ea5f64cca7",
+   "role": "development"
+  },
+  {
+   "id": "P03",
+   "source": "8eeef7b0398d018283e83e275399eabee6a58cc3728a5685c52ade219f05a37c",
+   "upstream_family": "056f85062a4468c506b0ef6e",
+   "role": "development"
+  },
+  {
+   "id": "P04",
+   "source": "2f86610b19b7e2c58ecdfa30c80c32ffa3eb8fed42b0f43852fcd32a8271b30d",
+   "upstream_family": "8da6121ccbaff71e00a70035",
+   "role": "development"
+  },
+  {
+   "id": "P05",
+   "source": "88de502dc01a9409dd7a46e2f3785a1d7b158726b207c9db47311dab5fa7a48c",
+   "upstream_family": "703ca8370dfff65dd8a48b18",
+   "role": "development"
+  },
+  {
+   "id": "P11",
+   "source": "3ddec629d716ddb07898c22e76de8d31c4e943ceb1faace0e9f56bf64e003d55",
+   "upstream_family": "3a3ea8744dc089a92ba0cc64",
+   "role": "development"
+  },
+  {
+   "id": "P12",
+   "source": "065648a2d74d5f89898e562f4ad42cce2274c217691a8ac6f9dc818abb5ad3bf",
+   "upstream_family": "e73adeac3ddc0a1a6c6ceb7a",
+   "role": "development"
+  },
+  {
+   "id": "P13",
+   "source": "7349786afdcb0d9db335ee63338679616b4663e2b86be152920b466b455f166f",
+   "upstream_family": "5a1281dc94ad7da334290923",
+   "role": "development"
+  },
+  {
+   "id": "P14",
+   "source": "6c91fcaf8439a95f8b039f80bfb0c7bb5c1152067f8ca8bb0f0bf5b7ccf4664e",
+   "upstream_family": "6667b3081fdfffd21b2945aa",
+   "role": "development"
+  },
+  {
+   "id": "P15",
+   "source": "95e383cdea331f2575b6db8673f039ab98355d3f5e1f741fd9f06ff9bcbf74e6",
+   "upstream_family": "326bd5ed0741da07c6f3f44a",
+   "role": "development"
+  },
+  {
+   "id": "N01",
+   "source": "916cc3c99f85f93656beaa4eb29a5fc60392a1d696f4ddb6fe434efcc7fb8e51",
+   "upstream_family": "402186614bb25efe3ad5dca6",
+   "role": "development"
+  },
+  {
+   "id": "N02",
+   "source": "c1c9c0042b9c41989e69888b1ca16ecbfc70ad897c9baf2216289e07704465e9",
+   "upstream_family": "e449d1fbee48bea37fcaff8c",
+   "role": "development"
+  },
+  {
+   "id": "N03",
+   "source": "c6415fdaa34117b9a4a898daefe127e5d2872d83b62c4d9332d8d48006a812fe",
+   "upstream_family": "40ce5109030ea89003044d9a",
+   "role": "development"
+  },
+  {
+   "id": "N04",
+   "source": "dba87308acca69c6eaf7bb123309e6c234847d16bf46ac21f8c7609bf4647634",
+   "upstream_family": "47f5b6672dfce91b3beb1e44",
+   "role": "development"
+  },
+  {
+   "id": "N05",
+   "source": "58f98d2abd6f3d26b3821875455adc7de2f92d5922697fa651e6fd2bf4f12c20",
+   "upstream_family": "63aeb6e0da445573714cc3eb",
+   "role": "development"
+  },
+  {
+   "id": "N06",
+   "source": "008b813cd01cbf695f2785cf429827222ac77f090da462c92c584bb7f9376327",
+   "upstream_family": "c807584ba4fb236597cbe677",
+   "role": "development"
+  }
+ ],
+ "overlap_exact_or_family_with_existing_engineering_panel": 0,
+ "failure_policy": "23 entries remain in roster; no weak labels; document exact reason preserved by compile runner",
+ "threshold_source": "fixed method config before fitting, not tuned from validation/test",
+ "scope_of_accuracy": "agreement against program-generated weak labels only; never a risk classification benchmark"
+}

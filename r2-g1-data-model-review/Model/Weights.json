@@ -1,0 +1,35 @@
+{
+ "schema": "PFGraphCheckpointV2",
+ "feature_version": "be7458e6c88073e0d3ba335ab56a560d88c7d3fac31b44f5e5dce1f37571e938",
+ "policy": "pf_weak_supervision_v2.1",
+ "tasks": [
+  "P",
+  "F"
+ ],
+ "config": {
+  "seed": 314159,
+  "architecture": "2xRGCN+1xRelationAttention",
+  "hidden": 128,
+  "bases": 6,
+  "heads": 4,
+  "dropout": 0.15,
+  "epochs": 16,
+  "early_stop": 5,
+  "learning_rate": 0.002,
+  "batch_graphs": 12,
+  "confidence_floor": 0.1,
+  "graph_family_limit": 144,
+  "split_salt": "r2-independent-disl-20261124-v1"
+ },
+ "epochs_run": 13,
+ "selected_epoch": 8,
+ "weights_sha256": "e37db560ed77c6bde7bf67a0238f64706e9412b98e89d19a4e63368732d7d194",
+ "fit_identity": "9d935d65eb79715e62cb50ceef6833187009d5a824ebc14ccf95e3dae95d2410",
+ "torch": "2.7.1+cpu",
+ "device": "cpu",
+ "thresholds": {
+  "p": 0.55,
+  "f": 0.55
+ },
+ "model_id": "d42662ad78ce057e3f0c7c99221e5f482666b04f74f357a891e369ecf291b835"
+}

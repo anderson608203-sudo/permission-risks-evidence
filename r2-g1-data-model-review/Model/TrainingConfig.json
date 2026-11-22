@@ -1,0 +1,15 @@
+{
+  "seed": 314159,
+  "architecture": "2xRGCN+1xRelationAttention",
+  "hidden": 128,
+  "bases": 6,
+  "heads": 4,
+  "dropout": 0.15,
+  "epochs": 16,
+  "early_stop": 5,
+  "learning_rate": 0.002,
+  "batch_graphs": 12,
+  "confidence_floor": 0.1,
+  "graph_family_limit": 144,
+  "split_salt": "r2-independent-disl-20261124-v1"
+}

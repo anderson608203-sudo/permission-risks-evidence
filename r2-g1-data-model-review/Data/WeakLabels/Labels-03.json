@@ -1,0 +1,3893 @@
+{
+  "scope": "Complete frozen weak label objects",
+  "members": [
+    {
+      "member": "F023",
+      "original_path": "dataset/labels/F023.json.gz",
+      "original_gzip_sha256": "7ab71c168b1d26e7b1cbdbab4af1b1f708b6f8f710b86cded6e1f64325e83ffc",
+      "original_decoded_sha256": "5cfc9c69586cff622d35c003d10aa1271145e25a9f980be5ffe61cd245992cae",
+      "label_artifact": {
+        "analysis_status": "completed",
+        "artifact_id": "4fcb6298db195427206e38abdb1a4544a45bf9228f2020a6afd15993850690dc",
+        "build_id": "e4317475b4a2d22b3d3c980930aa06b6a4ddf0b0e57230ffe8333954f01e0509",
+        "graph_id": "efb455cec7e55e01413e09c4fc5f916f18844803612f3ea7b25df1a2b1809ace",
+        "parents": [
+          "efb455cec7e55e01413e09c4fc5f916f18844803612f3ea7b25df1a2b1809ace"
+        ],
+        "policy": "pf_weak_supervision_v2.1",
+        "rows": [
+          {
+            "anchor": {
+              "ast_id": 1030,
+              "file": "unit.sol",
+              "length": 51,
+              "start": 25092
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1030
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1030"
+          },
+          {
+            "anchor": {
+              "ast_id": 1067,
+              "file": "unit.sol",
+              "length": 72,
+              "start": 26091
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1067
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1067"
+          },
+          {
+            "anchor": {
+              "ast_id": 1069,
+              "file": "unit.sol",
+              "length": 59,
+              "start": 26217
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1069
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1069"
+          },
+          {
+            "anchor": {
+              "ast_id": 923,
+              "file": "unit.sol",
+              "length": 22,
+              "start": 22986
+            },
+            "declaration": {
+              "fields": [],
+              "root": 923
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_253ca54e39d1e8eb1d44:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_253ca54e39d1e8eb1d44"
+                      },
+                      {
+                        "condition": "p:path_3a9a218ca94403a5db15:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_3a9a218ca94403a5db15"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_253ca54e39d1e8eb1d44:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_253ca54e39d1e8eb1d44"
+                      },
+                      {
+                        "condition": "p:path_3a9a218ca94403a5db15:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_3a9a218ca94403a5db15"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:923"
+          }
+        ],
+        "schema": "WeakStateLabelsV2",
+        "schema_version": "2.0.0",
+        "source_anchors": [
+          {
+            "ast_id": 1504,
+            "file": "unit.sol",
+            "length": 5534,
+            "start": 25931
+          }
+        ],
+        "target_id": "unit.sol:DePayPaymentsV1",
+        "typed_gaps": []
+      }
+    },
+    {
+      "member": "F024",
+      "original_path": "dataset/labels/F024.json.gz",
+      "original_gzip_sha256": "ce8da5fdcde8a33aa09af4222df2a8713ebc014f34484fef1d29c42f0d9bb29f",
+      "original_decoded_sha256": "3b7c7b022943ef3ae030ef6fb5f1600a1ebfce004e9b59499da333d1ccdedac6",
+      "label_artifact": {
+        "analysis_status": "completed",
+        "artifact_id": "3e8df4410ece4585545fc2fb1919ef5f0fb88d2016019da21ce91bfe17e03f5e",
+        "build_id": "c5d7f06d9ea7a42ed7faf8b79aea0499326dafd09aceaeda033372aeb5b9b8f8",
+        "graph_id": "0166e961647a3149934249660caba5f277317eff877c1044509af02737e10fc7",
+        "parents": [
+          "0166e961647a3149934249660caba5f277317eff877c1044509af02737e10fc7"
+        ],
+        "policy": "pf_weak_supervision_v2.1",
+        "rows": [
+          {
+            "anchor": {
+              "ast_id": 302,
+              "file": "unit.sol",
+              "length": 22,
+              "start": 9274
+            },
+            "declaration": {
+              "fields": [],
+              "root": 302
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_0b33ab4b4a2e174b75f3:g2",
+                        "kind": "caller_guard",
+                        "path": "p:path_0b33ab4b4a2e174b75f3"
+                      },
+                      {
+                        "condition": "p:path_dcb3133219c29d609d78:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_dcb3133219c29d609d78"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_0b33ab4b4a2e174b75f3:g2",
+                        "kind": "caller_guard",
+                        "path": "p:path_0b33ab4b4a2e174b75f3"
+                      },
+                      {
+                        "condition": "p:path_dcb3133219c29d609d78:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_dcb3133219c29d609d78"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:302"
+          },
+          {
+            "anchor": {
+              "ast_id": 583,
+              "file": "unit.sol",
+              "length": 46,
+              "start": 15298
+            },
+            "declaration": {
+              "fields": [],
+              "root": 583
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.95,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.95,
+                    "evidence": [
+                      {
+                        "credit": "p:path_0b33ab4b4a2e174b75f3:w1",
+                        "debit": "p:path_0b33ab4b4a2e174b75f3:w0",
+                        "kind": "paired_holder_updates",
+                        "ordinary": true,
+                        "path": "p:path_0b33ab4b4a2e174b75f3"
+                      },
+                      {
+                        "credit": "p:path_d3a7496cffc998f75864:w1",
+                        "debit": "p:path_d3a7496cffc998f75864:w0",
+                        "kind": "paired_holder_updates",
+                        "ordinary": false,
+                        "path": "p:path_d3a7496cffc998f75864"
+                      }
+                    ],
+                    "rule": "authored_paired_ledger_and_observation",
+                    "sign": 1
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.91,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.91,
+                    "evidence": [
+                      {
+                        "effect": "p:path_0b33ab4b4a2e174b75f3:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_0b33ab4b4a2e174b75f3"
+                      },
+                      {
+                        "effect": "p:path_c2d669ba9441cad73334:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_c2d669ba9441cad73334"
+                      },
+                      {
+                        "effect": "p:path_c8f6f50358384dbb71ff:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_c8f6f50358384dbb71ff"
+                      },
+                      {
+                        "effect": "p:path_cf375c03ff63dc8ca362:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_cf375c03ff63dc8ca362"
+                      },
+                      {
+                        "effect": "p:path_d3a7496cffc998f75864:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_d3a7496cffc998f75864"
+                      },
+                      {
+                        "effect": "p:path_d979fde24790999d16e9:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_d979fde24790999d16e9"
+                      }
+                    ],
+                    "rule": "only_amount_capacity_guard_in_authored_ledger",
+                    "sign": 0
+                  }
+                ]
+              }
+            },
+            "state": "s:583"
+          },
+          {
+            "anchor": {
+              "ast_id": 589,
+              "file": "unit.sol",
+              "length": 69,
+              "start": 15351
+            },
+            "declaration": {
+              "fields": [],
+              "root": 589
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.89,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.89,
+                    "evidence": [
+                      {
+                        "effect": "p:path_c2d669ba9441cad73334:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_c2d669ba9441cad73334"
+                      },
+                      {
+                        "effect": "p:path_cf375c03ff63dc8ca362:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_cf375c03ff63dc8ca362"
+                      },
+                      {
+                        "effect": "p:path_d3a7496cffc998f75864:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_d3a7496cffc998f75864"
+                      }
+                    ],
+                    "rule": "consumable_delegation_without_value_effect",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.94,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.94,
+                    "evidence": [
+                      {
+                        "effect": "p:path_c2d669ba9441cad73334:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_c2d669ba9441cad73334"
+                      },
+                      {
+                        "effect": "p:path_cf375c03ff63dc8ca362:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_cf375c03ff63dc8ca362"
+                      },
+                      {
+                        "effect": "p:path_d3a7496cffc998f75864:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_d3a7496cffc998f75864"
+                      }
+                    ],
+                    "rule": "structural_delegation_consumption",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:589"
+          },
+          {
+            "anchor": {
+              "ast_id": 600,
+              "file": "unit.sol",
+              "length": 45,
+              "start": 15427
+            },
+            "declaration": {
+              "fields": [],
+              "root": 600
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:600"
+          },
+          {
+            "anchor": {
+              "ast_id": 603,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 15479
+            },
+            "declaration": {
+              "fields": [],
+              "root": 603
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:603"
+          },
+          {
+            "anchor": {
+              "ast_id": 606,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 15529
+            },
+            "declaration": {
+              "fields": [],
+              "root": 606
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:606"
+          },
+          {
+            "anchor": {
+              "ast_id": 609,
+              "file": "unit.sol",
+              "length": 28,
+              "start": 15579
+            },
+            "declaration": {
+              "fields": [],
+              "root": 609
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:609"
+          },
+          {
+            "anchor": {
+              "ast_id": 618,
+              "file": "unit.sol",
+              "length": 48,
+              "start": 15614
+            },
+            "declaration": {
+              "fields": [],
+              "root": 618
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:618"
+          },
+          {
+            "anchor": {
+              "ast_id": 621,
+              "file": "unit.sol",
+              "length": 28,
+              "start": 15669
+            },
+            "declaration": {
+              "fields": [],
+              "root": 621
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:621"
+          },
+          {
+            "anchor": {
+              "ast_id": 625,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 15704
+            },
+            "declaration": {
+              "fields": [],
+              "root": 625
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:625"
+          }
+        ],
+        "schema": "WeakStateLabelsV2",
+        "schema_version": "2.0.0",
+        "source_anchors": [
+          {
+            "ast_id": 1068,
+            "file": "unit.sol",
+            "length": 6323,
+            "start": 15170
+          }
+        ],
+        "target_id": "unit.sol:NewShepardRocket",
+        "typed_gaps": []
+      }
+    },
+    {
+      "member": "F025",
+      "original_path": "dataset/labels/F025.json.gz",
+      "original_gzip_sha256": "482018c302ae41850ae8505ab1295f751ec6e66c119c64847cdb14c83c502e36",
+      "original_decoded_sha256": "a2f3c8cc8d7b828762bb80c6bd1c067c18e102f5cf4e5251e7c1c0b8111653d0",
+      "label_artifact": {
+        "analysis_status": "completed",
+        "artifact_id": "fd9d0d28a7efcfce1990d2386db0001e117ec61e8880962789b08614f6c989e8",
+        "build_id": "09935c3c78a71cb339eea45229b9d0056a41f0cd89ff5b786c3cfdd2bdc48ea3",
+        "graph_id": "ea9a7ae92ce62341cb0ffea1fe52d48ef988fc6c552a2c97757e704efcf1bff2",
+        "parents": [
+          "ea9a7ae92ce62341cb0ffea1fe52d48ef988fc6c552a2c97757e704efcf1bff2"
+        ],
+        "policy": "pf_weak_supervision_v2.1",
+        "rows": [
+          {
+            "anchor": {
+              "ast_id": 284,
+              "file": "unit.sol",
+              "length": 22,
+              "start": 3041
+            },
+            "declaration": {
+              "fields": [],
+              "root": 284
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_911f68ef5c7ed86335bc:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_911f68ef5c7ed86335bc"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_911f68ef5c7ed86335bc:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_911f68ef5c7ed86335bc"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:284"
+          },
+          {
+            "anchor": {
+              "ast_id": 286,
+              "file": "unit.sol",
+              "length": 30,
+              "start": 3067
+            },
+            "declaration": {
+              "fields": [],
+              "root": 286
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:286"
+          },
+          {
+            "anchor": {
+              "ast_id": 386,
+              "file": "unit.sol",
+              "length": 45,
+              "start": 3975
+            },
+            "declaration": {
+              "fields": [],
+              "root": 386
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:386"
+          },
+          {
+            "anchor": {
+              "ast_id": 392,
+              "file": "unit.sol",
+              "length": 69,
+              "start": 4024
+            },
+            "declaration": {
+              "fields": [],
+              "root": 392
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.89,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.89,
+                    "evidence": [
+                      {
+                        "effect": "p:path_82e948700a4cb2da4007:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_82e948700a4cb2da4007"
+                      },
+                      {
+                        "effect": "p:path_9ee1308adeb5196c0f5b:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_9ee1308adeb5196c0f5b"
+                      },
+                      {
+                        "effect": "p:path_d444a64dcf8d326b9cfa:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_d444a64dcf8d326b9cfa"
+                      }
+                    ],
+                    "rule": "consumable_delegation_without_value_effect",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.94,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.94,
+                    "evidence": [
+                      {
+                        "effect": "p:path_82e948700a4cb2da4007:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_82e948700a4cb2da4007"
+                      },
+                      {
+                        "effect": "p:path_9ee1308adeb5196c0f5b:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_9ee1308adeb5196c0f5b"
+                      },
+                      {
+                        "effect": "p:path_d444a64dcf8d326b9cfa:w0",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_d444a64dcf8d326b9cfa"
+                      }
+                    ],
+                    "rule": "structural_delegation_consumption",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:392"
+          },
+          {
+            "anchor": {
+              "ast_id": 396,
+              "file": "unit.sol",
+              "length": 52,
+              "start": 4097
+            },
+            "declaration": {
+              "fields": [],
+              "root": 396
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:396"
+          },
+          {
+            "anchor": {
+              "ast_id": 403,
+              "file": "unit.sol",
+              "length": 53,
+              "start": 4155
+            },
+            "declaration": {
+              "fields": [],
+              "root": 403
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:403"
+          },
+          {
+            "anchor": {
+              "ast_id": 405,
+              "file": "unit.sol",
+              "length": 23,
+              "start": 4216
+            },
+            "declaration": {
+              "fields": [],
+              "root": 405
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:405"
+          },
+          {
+            "anchor": {
+              "ast_id": 407,
+              "file": "unit.sol",
+              "length": 34,
+              "start": 4243
+            },
+            "declaration": {
+              "fields": [],
+              "root": 407
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_3f946d90efa8af3cd92b:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_3f946d90efa8af3cd92b"
+                      },
+                      {
+                        "condition": "p:path_5fa61be8e0c040d4f8ff:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_5fa61be8e0c040d4f8ff"
+                      },
+                      {
+                        "condition": "p:path_c3ab533c2aca2e61a1f1:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_c3ab533c2aca2e61a1f1"
+                      },
+                      {
+                        "condition": "p:path_da07ca22c61ffaa23aed:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_da07ca22c61ffaa23aed"
+                      },
+                      {
+                        "condition": "p:path_ddebc7024596474e7b39:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_ddebc7024596474e7b39"
+                      },
+                      {
+                        "condition": "p:path_ed87da5b5eb365581187:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_ed87da5b5eb365581187"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_3f946d90efa8af3cd92b:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_3f946d90efa8af3cd92b"
+                      },
+                      {
+                        "condition": "p:path_5fa61be8e0c040d4f8ff:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_5fa61be8e0c040d4f8ff"
+                      },
+                      {
+                        "condition": "p:path_c3ab533c2aca2e61a1f1:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_c3ab533c2aca2e61a1f1"
+                      },
+                      {
+                        "condition": "p:path_da07ca22c61ffaa23aed:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_da07ca22c61ffaa23aed"
+                      },
+                      {
+                        "condition": "p:path_ddebc7024596474e7b39:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_ddebc7024596474e7b39"
+                      },
+                      {
+                        "condition": "p:path_ed87da5b5eb365581187:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_ed87da5b5eb365581187"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:407"
+          },
+          {
+            "anchor": {
+              "ast_id": 409,
+              "file": "unit.sol",
+              "length": 28,
+              "start": 4281
+            },
+            "declaration": {
+              "fields": [],
+              "root": 409
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:409"
+          },
+          {
+            "anchor": {
+              "ast_id": 412,
+              "file": "unit.sol",
+              "length": 42,
+              "start": 4317
+            },
+            "declaration": {
+              "fields": [],
+              "root": 412
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:412"
+          },
+          {
+            "anchor": {
+              "ast_id": 415,
+              "file": "unit.sol",
+              "length": 46,
+              "start": 4363
+            },
+            "declaration": {
+              "fields": [],
+              "root": 415
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:415"
+          },
+          {
+            "anchor": {
+              "ast_id": 418,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 4413
+            },
+            "declaration": {
+              "fields": [],
+              "root": 418
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:418"
+          },
+          {
+            "anchor": {
+              "ast_id": 421,
+              "file": "unit.sol",
+              "length": 35,
+              "start": 4462
+            },
+            "declaration": {
+              "fields": [],
+              "root": 421
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:421"
+          },
+          {
+            "anchor": {
+              "ast_id": 423,
+              "file": "unit.sol",
+              "length": 21,
+              "start": 4501
+            },
+            "declaration": {
+              "fields": [],
+              "root": 423
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_981fa3354dabd5774eb9:g4",
+                        "kind": "caller_guard",
+                        "path": "p:path_981fa3354dabd5774eb9"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_981fa3354dabd5774eb9:g4",
+                        "kind": "caller_guard",
+                        "path": "p:path_981fa3354dabd5774eb9"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:423"
+          },
+          {
+            "anchor": {
+              "ast_id": 425,
+              "file": "unit.sol",
+              "length": 22,
+              "start": 4526
+            },
+            "declaration": {
+              "fields": [],
+              "root": 425
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:425"
+          },
+          {
+            "anchor": {
+              "ast_id": 428,
+              "file": "unit.sol",
+              "length": 28,
+              "start": 4552
+            },
+            "declaration": {
+              "fields": [],
+              "root": 428
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:428"
+          },
+          {
+            "anchor": {
+              "ast_id": 431,
+              "file": "unit.sol",
+              "length": 33,
+              "start": 4584
+            },
+            "declaration": {
+              "fields": [],
+              "root": 431
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:431"
+          }
+        ],
+        "schema": "WeakStateLabelsV2",
+        "schema_version": "2.0.0",
+        "source_anchors": [
+          {
+            "ast_id": 1149,
+            "file": "unit.sol",
+            "length": 5713,
+            "start": 3896
+          }
+        ],
+        "target_id": "unit.sol:BertETH",
+        "typed_gaps": []
+      }
+    },
+    {
+      "member": "F026",
+      "original_path": "dataset/labels/F026.json.gz",
+      "original_gzip_sha256": "3bd6597e642937aa6fd394016feab19772d58bfde6aa5b00007d735ebea5ebbe",
+      "original_decoded_sha256": "1b90ed19f0014fca64477a1367ec83f2ab83b365f86bc4f1a5eb7a2acb100f4e",
+      "label_artifact": {
+        "analysis_status": "completed",
+        "artifact_id": "973931463ff68cf994d27cd4d41b875a02b3392b2f3ba7f3fcdc27d2aabd99f8",
+        "build_id": "eb60cd7d5dd979469b04eba83e144ebd070314ff9441b14997bfb5142c08f101",
+        "graph_id": "2bb76fda5d42243f378bcc721c2cf5992d05bd8102da399c4f82785fa0d0a1b4",
+        "parents": [
+          "2bb76fda5d42243f378bcc721c2cf5992d05bd8102da399c4f82785fa0d0a1b4"
+        ],
+        "policy": "pf_weak_supervision_v2.1",
+        "rows": [
+          {
+            "anchor": {
+              "ast_id": 1527,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 20114
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1527
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1527"
+          },
+          {
+            "anchor": {
+              "ast_id": 1530,
+              "file": "unit.sol",
+              "length": 37,
+              "start": 20162
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1530
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1530"
+          },
+          {
+            "anchor": {
+              "ast_id": 1532,
+              "file": "unit.sol",
+              "length": 23,
+              "start": 20208
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1532
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1532"
+          },
+          {
+            "anchor": {
+              "ast_id": 1591,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 21017
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1591
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1591"
+          },
+          {
+            "anchor": {
+              "ast_id": 1595,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 21067
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1595
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1595"
+          },
+          {
+            "anchor": {
+              "ast_id": 1601,
+              "file": "unit.sol",
+              "length": 67,
+              "start": 21117
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1601
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1601"
+          },
+          {
+            "anchor": {
+              "ast_id": 1605,
+              "file": "unit.sol",
+              "length": 51,
+              "start": 21193
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1605
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1605"
+          },
+          {
+            "anchor": {
+              "ast_id": 1609,
+              "file": "unit.sol",
+              "length": 44,
+              "start": 21251
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1609
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1609"
+          },
+          {
+            "anchor": {
+              "ast_id": 1613,
+              "file": "unit.sol",
+              "length": 53,
+              "start": 21302
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1613
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1613"
+          },
+          {
+            "anchor": {
+              "ast_id": 1617,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 21362
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1617
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1617"
+          },
+          {
+            "anchor": {
+              "ast_id": 1620,
+              "file": "unit.sol",
+              "length": 27,
+              "start": 21412
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1620
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1620"
+          },
+          {
+            "anchor": {
+              "ast_id": 1627,
+              "file": "unit.sol",
+              "length": 42,
+              "start": 21448
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1627
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1627"
+          },
+          {
+            "anchor": {
+              "ast_id": 1634,
+              "file": "unit.sol",
+              "length": 40,
+              "start": 21497
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1634
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1634"
+          },
+          {
+            "anchor": {
+              "ast_id": 1643,
+              "file": "unit.sol",
+              "length": 49,
+              "start": 21544
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1643
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1643"
+          },
+          {
+            "anchor": {
+              "ast_id": 1645,
+              "file": "unit.sol",
+              "length": 26,
+              "start": 21600
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1645
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1645"
+          },
+          {
+            "anchor": {
+              "ast_id": 1647,
+              "file": "unit.sol",
+              "length": 33,
+              "start": 21633
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1647
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1647"
+          },
+          {
+            "anchor": {
+              "ast_id": 1650,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 21697
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1650
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1650"
+          },
+          {
+            "anchor": {
+              "ast_id": 1653,
+              "file": "unit.sol",
+              "length": 35,
+              "start": 21749
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1653
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1653"
+          },
+          {
+            "anchor": {
+              "ast_id": 1656,
+              "file": "unit.sol",
+              "length": 29,
+              "start": 21791
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1656
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1656"
+          },
+          {
+            "anchor": {
+              "ast_id": 1659,
+              "file": "unit.sol",
+              "length": 28,
+              "start": 21827
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1659
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1659"
+          },
+          {
+            "anchor": {
+              "ast_id": 1662,
+              "file": "unit.sol",
+              "length": 38,
+              "start": 21864
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1662
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1662"
+          },
+          {
+            "anchor": {
+              "ast_id": 1664,
+              "file": "unit.sol",
+              "length": 36,
+              "start": 21909
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1664
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1664"
+          },
+          {
+            "anchor": {
+              "ast_id": 1666,
+              "file": "unit.sol",
+              "length": 35,
+              "start": 21952
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1666
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1666"
+          },
+          {
+            "anchor": {
+              "ast_id": 1675,
+              "file": "unit.sol",
+              "length": 54,
+              "start": 21996
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1675
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1675"
+          },
+          {
+            "anchor": {
+              "ast_id": 1681,
+              "file": "unit.sol",
+              "length": 49,
+              "start": 22097
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1681
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1681"
+          },
+          {
+            "anchor": {
+              "ast_id": 1684,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 22211
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1684
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1684"
+          },
+          {
+            "anchor": {
+              "ast_id": 1687,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 22310
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1687
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1687"
+          },
+          {
+            "anchor": {
+              "ast_id": 1690,
+              "file": "unit.sol",
+              "length": 29,
+              "start": 22391
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1690
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1690"
+          },
+          {
+            "anchor": {
+              "ast_id": 1693,
+              "file": "unit.sol",
+              "length": 29,
+              "start": 22427
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1693
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1693"
+          },
+          {
+            "anchor": {
+              "ast_id": 1695,
+              "file": "unit.sol",
+              "length": 23,
+              "start": 22465
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1695
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1695"
+          },
+          {
+            "anchor": {
+              "ast_id": 1698,
+              "file": "unit.sol",
+              "length": 42,
+              "start": 22544
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1698
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1698"
+          },
+          {
+            "anchor": {
+              "ast_id": 1701,
+              "file": "unit.sol",
+              "length": 71,
+              "start": 22652
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1701
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1701"
+          },
+          {
+            "anchor": {
+              "ast_id": 1704,
+              "file": "unit.sol",
+              "length": 32,
+              "start": 22732
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1704
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1704"
+          },
+          {
+            "anchor": {
+              "ast_id": 1707,
+              "file": "unit.sol",
+              "length": 53,
+              "start": 22813
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1707
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1707"
+          },
+          {
+            "anchor": {
+              "ast_id": 1710,
+              "file": "unit.sol",
+              "length": 31,
+              "start": 22875
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1710
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1710"
+          },
+          {
+            "anchor": {
+              "ast_id": 1713,
+              "file": "unit.sol",
+              "length": 47,
+              "start": 22951
+            },
+            "declaration": {
+              "fields": [],
+              "root": 1713
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:1713"
+          },
+          {
+            "anchor": {
+              "ast_id": 483,
+              "file": "unit.sol",
+              "length": 30,
+              "start": 6826
+            },
+            "declaration": {
+              "fields": [],
+              "root": 483
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_0599ee34b28881a95444:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_0599ee34b28881a95444"
+                      },
+                      {
+                        "condition": "p:path_186b2af93d024251ed1e:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_186b2af93d024251ed1e"
+                      },
+                      {
+                        "condition": "p:path_19d1066ba6ea6d0a4a27:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_19d1066ba6ea6d0a4a27"
+                      },
+                      {
+                        "condition": "p:path_211caf5edc75f7790c74:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_211caf5edc75f7790c74"
+                      },
+                      {
+                        "condition": "p:path_39b3e8dbf0b2018e00de:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_39b3e8dbf0b2018e00de"
+                      },
+                      {
+                        "condition": "p:path_400d8e4ab219cd5b3c20:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_400d8e4ab219cd5b3c20"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_0599ee34b28881a95444:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_0599ee34b28881a95444"
+                      },
+                      {
+                        "condition": "p:path_186b2af93d024251ed1e:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_186b2af93d024251ed1e"
+                      },
+                      {
+                        "condition": "p:path_19d1066ba6ea6d0a4a27:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_19d1066ba6ea6d0a4a27"
+                      },
+                      {
+                        "condition": "p:path_211caf5edc75f7790c74:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_211caf5edc75f7790c74"
+                      },
+                      {
+                        "condition": "p:path_39b3e8dbf0b2018e00de:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_39b3e8dbf0b2018e00de"
+                      },
+                      {
+                        "condition": "p:path_400d8e4ab219cd5b3c20:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_400d8e4ab219cd5b3c20"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:483"
+          },
+          {
+            "anchor": {
+              "ast_id": 485,
+              "file": "unit.sol",
+              "length": 38,
+              "start": 6863
+            },
+            "declaration": {
+              "fields": [],
+              "root": 485
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_7b0bb5aa44479daded92:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_7b0bb5aa44479daded92"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_7b0bb5aa44479daded92:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_7b0bb5aa44479daded92"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:485"
+          },
+          {
+            "anchor": {
+              "ast_id": 487,
+              "file": "unit.sol",
+              "length": 25,
+              "start": 6908
+            },
+            "declaration": {
+              "fields": [],
+              "root": 487
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:487"
+          }
+        ],
+        "schema": "WeakStateLabelsV2",
+        "schema_version": "2.0.0",
+        "source_anchors": [
+          {
+            "ast_id": 3822,
+            "file": "unit.sol",
+            "length": 22788,
+            "start": 20878
+          }
+        ],
+        "target_id": "unit.sol:ApeCapital",
+        "typed_gaps": []
+      }
+    },
+    {
+      "member": "F027",
+      "original_path": "dataset/labels/F027.json.gz",
+      "original_gzip_sha256": "6a9a74b97d63df1e8824069deb9e512f3cc5e5fbe9a9a18b7f9ef173f6add420",
+      "original_decoded_sha256": "0a36362dfc340e3fd2a723e9abe7472300b49612a3b4c40363f9ba347ff9471b",
+      "label_artifact": {
+        "analysis_status": "completed",
+        "artifact_id": "a0df9efa5df8cbbd45f54b23dbf1a9503f6a96018517fd9381d13800538dd7b2",
+        "build_id": "a2f32dabb54326ed3a6534466ee24fe1316ba370cc0cbcbfe7071b00fef7ba86",
+        "graph_id": "6147c7829386ede1f9a513fbedc5feedd765fc63095145b7acb2628bc05a6fb6",
+        "parents": [
+          "6147c7829386ede1f9a513fbedc5feedd765fc63095145b7acb2628bc05a6fb6"
+        ],
+        "policy": "pf_weak_supervision_v2.1",
+        "rows": [
+          {
+            "anchor": {
+              "ast_id": 228,
+              "file": "unit.sol",
+              "length": 22,
+              "start": 2668
+            },
+            "declaration": {
+              "fields": [],
+              "root": 228
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_360e24cdc6bdbfe9548c:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_360e24cdc6bdbfe9548c"
+                      },
+                      {
+                        "condition": "p:path_425f763853771d2a017f:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_425f763853771d2a017f"
+                      },
+                      {
+                        "condition": "p:path_4635622d100cadee62ff:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_4635622d100cadee62ff"
+                      },
+                      {
+                        "condition": "p:path_486d49c459c9e0656963:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_486d49c459c9e0656963"
+                      },
+                      {
+                        "condition": "p:path_a0c5b3df717faaffabde:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_a0c5b3df717faaffabde"
+                      },
+                      {
+                        "condition": "p:path_b009242b5349e0d6fb5f:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_b009242b5349e0d6fb5f"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_360e24cdc6bdbfe9548c:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_360e24cdc6bdbfe9548c"
+                      },
+                      {
+                        "condition": "p:path_425f763853771d2a017f:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_425f763853771d2a017f"
+                      },
+                      {
+                        "condition": "p:path_4635622d100cadee62ff:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_4635622d100cadee62ff"
+                      },
+                      {
+                        "condition": "p:path_486d49c459c9e0656963:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_486d49c459c9e0656963"
+                      },
+                      {
+                        "condition": "p:path_a0c5b3df717faaffabde:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_a0c5b3df717faaffabde"
+                      },
+                      {
+                        "condition": "p:path_b009242b5349e0d6fb5f:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_b009242b5349e0d6fb5f"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:228"
+          },
+          {
+            "anchor": {
+              "ast_id": 230,
+              "file": "unit.sol",
+              "length": 30,
+              "start": 2697
+            },
+            "declaration": {
+              "fields": [],
+              "root": 230
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:230"
+          },
+          {
+            "anchor": {
+              "ast_id": 368,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 4361
+            },
+            "declaration": {
+              "fields": [],
+              "root": 368
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:368"
+          },
+          {
+            "anchor": {
+              "ast_id": 372,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 4411
+            },
+            "declaration": {
+              "fields": [],
+              "root": 372
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:372"
+          },
+          {
+            "anchor": {
+              "ast_id": 378,
+              "file": "unit.sol",
+              "length": 67,
+              "start": 4461
+            },
+            "declaration": {
+              "fields": [],
+              "root": 378
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:378"
+          },
+          {
+            "anchor": {
+              "ast_id": 382,
+              "file": "unit.sol",
+              "length": 51,
+              "start": 4535
+            },
+            "declaration": {
+              "fields": [],
+              "root": 382
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:382"
+          },
+          {
+            "anchor": {
+              "ast_id": 386,
+              "file": "unit.sol",
+              "length": 37,
+              "start": 4593
+            },
+            "declaration": {
+              "fields": [],
+              "root": 386
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:386"
+          },
+          {
+            "anchor": {
+              "ast_id": 390,
+              "file": "unit.sol",
+              "length": 44,
+              "start": 4637
+            },
+            "declaration": {
+              "fields": [],
+              "root": 390
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:390"
+          },
+          {
+            "anchor": {
+              "ast_id": 397,
+              "file": "unit.sol",
+              "length": 42,
+              "start": 4688
+            },
+            "declaration": {
+              "fields": [],
+              "root": 397
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:397"
+          },
+          {
+            "anchor": {
+              "ast_id": 404,
+              "file": "unit.sol",
+              "length": 55,
+              "start": 4737
+            },
+            "declaration": {
+              "fields": [],
+              "root": 404
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:404"
+          },
+          {
+            "anchor": {
+              "ast_id": 413,
+              "file": "unit.sol",
+              "length": 49,
+              "start": 4799
+            },
+            "declaration": {
+              "fields": [],
+              "root": 413
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:413"
+          },
+          {
+            "anchor": {
+              "ast_id": 415,
+              "file": "unit.sol",
+              "length": 26,
+              "start": 4855
+            },
+            "declaration": {
+              "fields": [],
+              "root": 415
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:415"
+          },
+          {
+            "anchor": {
+              "ast_id": 418,
+              "file": "unit.sol",
+              "length": 44,
+              "start": 4888
+            },
+            "declaration": {
+              "fields": [],
+              "root": 418
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:418"
+          },
+          {
+            "anchor": {
+              "ast_id": 421,
+              "file": "unit.sol",
+              "length": 45,
+              "start": 4939
+            },
+            "declaration": {
+              "fields": [],
+              "root": 421
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:421"
+          },
+          {
+            "anchor": {
+              "ast_id": 424,
+              "file": "unit.sol",
+              "length": 36,
+              "start": 4991
+            },
+            "declaration": {
+              "fields": [],
+              "root": 424
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:424"
+          },
+          {
+            "anchor": {
+              "ast_id": 426,
+              "file": "unit.sol",
+              "length": 23,
+              "start": 5034
+            },
+            "declaration": {
+              "fields": [],
+              "root": 426
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:426"
+          },
+          {
+            "anchor": {
+              "ast_id": 428,
+              "file": "unit.sol",
+              "length": 24,
+              "start": 5064
+            },
+            "declaration": {
+              "fields": [],
+              "root": 428
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:428"
+          },
+          {
+            "anchor": {
+              "ast_id": 431,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 5095
+            },
+            "declaration": {
+              "fields": [],
+              "root": 431
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:431"
+          },
+          {
+            "anchor": {
+              "ast_id": 434,
+              "file": "unit.sol",
+              "length": 43,
+              "start": 5143
+            },
+            "declaration": {
+              "fields": [],
+              "root": 434
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:434"
+          },
+          {
+            "anchor": {
+              "ast_id": 436,
+              "file": "unit.sol",
+              "length": 47,
+              "start": 5193
+            },
+            "declaration": {
+              "fields": [],
+              "root": 436
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:436"
+          },
+          {
+            "anchor": {
+              "ast_id": 439,
+              "file": "unit.sol",
+              "length": 42,
+              "start": 5247
+            },
+            "declaration": {
+              "fields": [],
+              "root": 439
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:439"
+          },
+          {
+            "anchor": {
+              "ast_id": 441,
+              "file": "unit.sol",
+              "length": 29,
+              "start": 5296
+            },
+            "declaration": {
+              "fields": [],
+              "root": 441
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:441"
+          },
+          {
+            "anchor": {
+              "ast_id": 443,
+              "file": "unit.sol",
+              "length": 24,
+              "start": 5332
+            },
+            "declaration": {
+              "fields": [],
+              "root": 443
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:443"
+          },
+          {
+            "anchor": {
+              "ast_id": 446,
+              "file": "unit.sol",
+              "length": 27,
+              "start": 5363
+            },
+            "declaration": {
+              "fields": [],
+              "root": 446
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:446"
+          },
+          {
+            "anchor": {
+              "ast_id": 449,
+              "file": "unit.sol",
+              "length": 32,
+              "start": 5397
+            },
+            "declaration": {
+              "fields": [],
+              "root": 449
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:449"
+          },
+          {
+            "anchor": {
+              "ast_id": 452,
+              "file": "unit.sol",
+              "length": 36,
+              "start": 5436
+            },
+            "declaration": {
+              "fields": [],
+              "root": 452
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:452"
+          },
+          {
+            "anchor": {
+              "ast_id": 455,
+              "file": "unit.sol",
+              "length": 38,
+              "start": 5479
+            },
+            "declaration": {
+              "fields": [],
+              "root": 455
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:455"
+          }
+        ],
+        "schema": "WeakStateLabelsV2",
+        "schema_version": "2.0.0",
+        "source_anchors": [
+          {
+            "ast_id": 1584,
+            "file": "unit.sol",
+            "length": 11563,
+            "start": 4274
+          }
+        ],
+        "target_id": "unit.sol:PinkShiba",
+        "typed_gaps": []
+      }
+    },
+    {
+      "member": "F028",
+      "original_path": "dataset/labels/F028.json.gz",
+      "original_gzip_sha256": "9b5cbc13f62cc3a1f088077b8d854f7960b8a23ec03476679310368578a5e6db",
+      "original_decoded_sha256": "db3b6e8bb0c8272fd7f4eae1673b0faa2e741dd01ef20d4589adfcb7bffeebff",
+      "label_artifact": {
+        "analysis_status": "completed",
+        "artifact_id": "89ae9e0a98b4377f8410aba9cc03615f3c56e64961605a0f849fb64dfdb73703",
+        "build_id": "620733fd943db737518bb398fb82ca6c3bf384efa65dd256d43d781a2f48b9ad",
+        "graph_id": "f4bcf82d9adea9cc86b4b927a81bfde2c0658fdaa59e1eb3992c2be1709e98eb",
+        "parents": [
+          "f4bcf82d9adea9cc86b4b927a81bfde2c0658fdaa59e1eb3992c2be1709e98eb"
+        ],
+        "policy": "pf_weak_supervision_v2.1",
+        "rows": [
+          {
+            "anchor": {
+              "ast_id": 10,
+              "file": "unit.sol",
+              "length": 37,
+              "start": 175
+            },
+            "declaration": {
+              "fields": [],
+              "root": 10
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:10"
+          },
+          {
+            "anchor": {
+              "ast_id": 12,
+              "file": "unit.sol",
+              "length": 36,
+              "start": 219
+            },
+            "declaration": {
+              "fields": [],
+              "root": 12
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:12"
+          },
+          {
+            "anchor": {
+              "ast_id": 14,
+              "file": "unit.sol",
+              "length": 29,
+              "start": 262
+            },
+            "declaration": {
+              "fields": [],
+              "root": 14
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:14"
+          },
+          {
+            "anchor": {
+              "ast_id": 18,
+              "file": "unit.sol",
+              "length": 36,
+              "start": 300
+            },
+            "declaration": {
+              "fields": [],
+              "root": 18
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.95,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.95,
+                    "evidence": [
+                      {
+                        "credit": "p:path_06a5d8578ae72d50203a:w2",
+                        "debit": "p:path_06a5d8578ae72d50203a:w1",
+                        "kind": "paired_holder_updates",
+                        "ordinary": false,
+                        "path": "p:path_06a5d8578ae72d50203a"
+                      },
+                      {
+                        "credit": "p:path_6811a5b2cd83ca064cac:w1",
+                        "debit": "p:path_6811a5b2cd83ca064cac:w0",
+                        "kind": "paired_holder_updates",
+                        "ordinary": false,
+                        "path": "p:path_6811a5b2cd83ca064cac"
+                      },
+                      {
+                        "credit": "p:path_cc244b20dabc72315cca:w1",
+                        "debit": "p:path_cc244b20dabc72315cca:w0",
+                        "kind": "paired_holder_updates",
+                        "ordinary": true,
+                        "path": "p:path_cc244b20dabc72315cca"
+                      }
+                    ],
+                    "rule": "authored_paired_ledger_and_observation",
+                    "sign": 1
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.91,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.91,
+                    "evidence": [
+                      {
+                        "effect": "p:path_06a5d8578ae72d50203a:w1",
+                        "kind": "amount_availability",
+                        "path": "p:path_06a5d8578ae72d50203a"
+                      },
+                      {
+                        "effect": "p:path_6811a5b2cd83ca064cac:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_6811a5b2cd83ca064cac"
+                      },
+                      {
+                        "effect": "p:path_cc244b20dabc72315cca:w0",
+                        "kind": "amount_availability",
+                        "path": "p:path_cc244b20dabc72315cca"
+                      }
+                    ],
+                    "rule": "only_amount_capacity_guard_in_authored_ledger",
+                    "sign": 0
+                  }
+                ]
+              }
+            },
+            "state": "s:18"
+          },
+          {
+            "anchor": {
+              "ast_id": 24,
+              "file": "unit.sol",
+              "length": 55,
+              "start": 343
+            },
+            "declaration": {
+              "fields": [],
+              "root": 24
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.89,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.89,
+                    "evidence": [
+                      {
+                        "effect": "p:path_06a5d8578ae72d50203a:w1",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_06a5d8578ae72d50203a"
+                      }
+                    ],
+                    "rule": "consumable_delegation_without_value_effect",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.94,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.94,
+                    "evidence": [
+                      {
+                        "effect": "p:path_06a5d8578ae72d50203a:w1",
+                        "kind": "same_ordered_keys_consumed",
+                        "path": "p:path_06a5d8578ae72d50203a"
+                      }
+                    ],
+                    "rule": "structural_delegation_consumption",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:24"
+          },
+          {
+            "anchor": {
+              "ast_id": 4,
+              "file": "unit.sol",
+              "length": 39,
+              "start": 84
+            },
+            "declaration": {
+              "fields": [],
+              "root": 4
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:4"
+          },
+          {
+            "anchor": {
+              "ast_id": 42,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 591
+            },
+            "declaration": {
+              "fields": [],
+              "root": 42
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:42"
+          },
+          {
+            "anchor": {
+              "ast_id": 45,
+              "file": "unit.sol",
+              "length": 108,
+              "start": 744
+            },
+            "declaration": {
+              "fields": [],
+              "root": 45
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:45"
+          },
+          {
+            "anchor": {
+              "ast_id": 49,
+              "file": "unit.sol",
+              "length": 38,
+              "start": 859
+            },
+            "declaration": {
+              "fields": [],
+              "root": 49
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:49"
+          },
+          {
+            "anchor": {
+              "ast_id": 7,
+              "file": "unit.sol",
+              "length": 38,
+              "start": 130
+            },
+            "declaration": {
+              "fields": [],
+              "root": 7
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:7"
+          }
+        ],
+        "schema": "WeakStateLabelsV2",
+        "schema_version": "2.0.0",
+        "source_anchors": [
+          {
+            "ast_id": 388,
+            "file": "unit.sol",
+            "length": 4998,
+            "start": 60
+          }
+        ],
+        "target_id": "unit.sol:EarnETH",
+        "typed_gaps": []
+      }
+    },
+    {
+      "member": "F029",
+      "original_path": "dataset/labels/F029.json.gz",
+      "original_gzip_sha256": "92c31e1b5677863f5a17c7c18ff4970a62a4ec5d771843671bb5c0712d4cbb0d",
+      "original_decoded_sha256": "6577e1bba9e5ecb3f61c8604286eb3e304882bf37c85029ec69f287963f47286",
+      "label_artifact": {
+        "analysis_status": "completed",
+        "artifact_id": "9eb568f72a8f32f65ac03b3f2843f5640e561eeffe481e990971a7c567a689e1",
+        "build_id": "9a0a67e0367758beb72de879768684e4f728d8d2116c5a67323c92a2956083e4",
+        "graph_id": "8235f3a9727aaa9985056b3789f3a2cadd29bcd40eb4b8643ccecc070238f8a5",
+        "parents": [
+          "8235f3a9727aaa9985056b3789f3a2cadd29bcd40eb4b8643ccecc070238f8a5"
+        ],
+        "policy": "pf_weak_supervision_v2.1",
+        "rows": [
+          {
+            "anchor": {
+              "ast_id": 173,
+              "file": "unit.sol",
+              "length": 22,
+              "start": 5375
+            },
+            "declaration": {
+              "fields": [],
+              "root": 173
+            },
+            "labels": {
+              "F": {
+                "confidence": 0.97,
+                "status": "resolved_weakly",
+                "value": 0,
+                "votes": [
+                  {
+                    "confidence": 0.97,
+                    "evidence": [
+                      {
+                        "condition": "p:path_44a79a18905fb07afadb:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_44a79a18905fb07afadb"
+                      },
+                      {
+                        "condition": "p:path_4763c17347ca3f1512fc:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_4763c17347ca3f1512fc"
+                      },
+                      {
+                        "condition": "p:path_d6c333e6b7bbd726396b:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_d6c333e6b7bbd726396b"
+                      }
+                    ],
+                    "rule": "authorization_or_control_non_quantity",
+                    "sign": 0
+                  }
+                ]
+              },
+              "P": {
+                "confidence": 0.98,
+                "status": "resolved_weakly",
+                "value": 1,
+                "votes": [
+                  {
+                    "confidence": 0.98,
+                    "evidence": [
+                      {
+                        "condition": "p:path_44a79a18905fb07afadb:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_44a79a18905fb07afadb"
+                      },
+                      {
+                        "condition": "p:path_4763c17347ca3f1512fc:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_4763c17347ca3f1512fc"
+                      },
+                      {
+                        "condition": "p:path_d6c333e6b7bbd726396b:g0",
+                        "kind": "caller_guard",
+                        "path": "p:path_d6c333e6b7bbd726396b"
+                      }
+                    ],
+                    "rule": "caller_bound_predicate",
+                    "sign": 1
+                  }
+                ]
+              }
+            },
+            "state": "s:173"
+          },
+          {
+            "anchor": {
+              "ast_id": 329,
+              "file": "unit.sol",
+              "length": 39,
+              "start": 8125
+            },
+            "declaration": {
+              "fields": [],
+              "root": 329
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:329"
+          },
+          {
+            "anchor": {
+              "ast_id": 332,
+              "file": "unit.sol",
+              "length": 44,
+              "start": 8168
+            },
+            "declaration": {
+              "fields": [],
+              "root": 332
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:332"
+          },
+          {
+            "anchor": {
+              "ast_id": 335,
+              "file": "unit.sol",
+              "length": 41,
+              "start": 8216
+            },
+            "declaration": {
+              "fields": [],
+              "root": 335
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:335"
+          },
+          {
+            "anchor": {
+              "ast_id": 339,
+              "file": "unit.sol",
+              "length": 50,
+              "start": 8303
+            },
+            "declaration": {
+              "fields": [],
+              "root": 339
+            },
+            "labels": {
+              "F": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              },
+              "P": {
+                "confidence": 0,
+                "status": "abstained",
+                "value": null,
+                "votes": []
+              }
+            },
+            "state": "s:339"
+          }
+        ],
+        "schema": "WeakStateLabelsV2",
+        "schema_version": "2.0.0",
+        "source_anchors": [
+          {
+            "ast_id": 549,
+            "file": "unit.sol",
+            "length": 2074,
+            "start": 8063
+          }
+        ],
+        "target_id": "unit.sol:MerkleDistributor",
+        "typed_gaps": []
+      }
+    }
+  ]
+}

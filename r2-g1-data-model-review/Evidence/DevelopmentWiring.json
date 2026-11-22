@@ -1,0 +1,126 @@
+{
+  "source": "Pre-G1 R2 engineering intake. Two unmodified prior index lists.",
+  "scope": "Four previously used R1 development cases only. No neutral detection reserve or G1 corpora was used here.",
+  "first_integration": [
+    {
+      "case": "P03",
+      "purpose": "retained_source_regression",
+      "status": "technical_failure",
+      "reason": {
+        "stage": "end_to_end",
+        "code": "TypeError",
+        "detail": "record() got multiple values for argument 'kind'"
+      },
+      "seconds": 0.2034
+    },
+    {
+      "case": "P05",
+      "purpose": "retained_source_regression",
+      "status": "technical_failure",
+      "reason": {
+        "stage": "end_to_end",
+        "code": "TypeError",
+        "detail": "record() got multiple values for argument 'kind'"
+      },
+      "seconds": 0.1067
+    },
+    {
+      "case": "P14",
+      "purpose": "retained_source_regression",
+      "status": "technical_failure",
+      "reason": {
+        "stage": "end_to_end",
+        "code": "TypeError",
+        "detail": "record() got multiple values for argument 'kind'"
+      },
+      "seconds": 2.1063
+    },
+    {
+      "case": "N02",
+      "purpose": "retained_source_regression",
+      "status": "technical_failure",
+      "reason": {
+        "stage": "end_to_end",
+        "code": "TypeError",
+        "detail": "record() got multiple values for argument 'kind'"
+      },
+      "seconds": 0.3154
+    }
+  ],
+  "integration_v2": [
+    {
+      "case": "P03",
+      "purpose": "retained_source_regression",
+      "status": "partial",
+      "id": "f4cacf6aa927b71b1d574a83c42c5c20eb04f37c229f2e673c5d30ed2735463b",
+      "counts": {
+        "bounded_no_witness": 3,
+        "same_effect_refuted": 6,
+        "conditional_only": 5
+      },
+      "solver": 44,
+      "error_count": 0,
+      "generated": 14,
+      "model_properties": 2,
+      "model_solver": 4,
+      "model_effect_solver": 4,
+      "findings": {},
+      "seconds": 1.3306
+    },
+    {
+      "case": "P05",
+      "purpose": "retained_source_regression",
+      "status": "partial",
+      "id": "2c892873f90703a6d7130479f8c8cf7274a35c1b42f33718e3c5165e6d62b975",
+      "counts": {
+        "same_effect_refuted": 6,
+        "conditional_only": 6
+      },
+      "solver": 38,
+      "error_count": 0,
+      "generated": 12,
+      "model_properties": 4,
+      "model_solver": 8,
+      "model_effect_solver": 8,
+      "findings": {},
+      "seconds": 1.4039
+    },
+    {
+      "case": "P14",
+      "purpose": "retained_source_regression",
+      "status": "partial",
+      "id": "1aa02befa6f11dc2b6da61a82b8d2bc73b556a20d46ab1043477f34dcd555910",
+      "counts": {
+        "unsupported": 50,
+        "bounded_no_witness": 13,
+        "conditional_only": 1,
+        "budget_skipped": 577
+      },
+      "solver": 22,
+      "error_count": 0,
+      "generated": 641,
+      "model_properties": 641,
+      "model_solver": 22,
+      "model_effect_solver": 22,
+      "findings": {},
+      "seconds": 5.2575
+    },
+    {
+      "case": "N02",
+      "purpose": "retained_source_regression",
+      "status": "partial",
+      "id": "5b2fe5e0ed54cba7a55ef855532daa75497789f1dc8c90ca78615583a12829d9",
+      "counts": {
+        "unsupported": 3
+      },
+      "solver": 0,
+      "error_count": 0,
+      "generated": 3,
+      "model_properties": 3,
+      "model_solver": 0,
+      "model_effect_solver": 0,
+      "findings": {},
+      "seconds": 0.3933
+    }
+  ]
+}
